@@ -111,6 +111,10 @@ p { margin: 0 0 16px; }
 /* Walnut hairline divider */
 .hairline { width: 80px; height: 1px; background: var(--walnut); margin: 0 0 24px; }
 
+/* === Real images inside .image / .portrait wrappers === */
+.image, .portrait { overflow: hidden; }
+.image > img, .portrait > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
 /* === Image placeholders — branded gradient === */
 .img-placeholder {
   position: relative;
