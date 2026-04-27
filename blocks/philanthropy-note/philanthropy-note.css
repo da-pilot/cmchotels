@@ -1,0 +1,78 @@
+/* philanthropy-note — civic posture band (mezzanine surface) */
+
+.philanthropy-note {
+  background: var(--mezzanine);
+  color: var(--linen);
+  border-top: 1px solid var(--walnut);
+  padding: var(--section-padding) var(--gutter);
+}
+
+.philanthropy-note .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.philanthropy-note .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: rgb(255 255 255 / 62%);
+  margin-bottom: 24px;
+}
+
+.philanthropy-note h2 {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  color: var(--linen);
+  margin: 0 0 24px;
+  letter-spacing: var(--tracking-display);
+}
+
+.philanthropy-note p {
+  color: rgb(255 255 255 / 86%);
+  font-size: var(--body-lg);
+  line-height: 1.5;
+  max-width: 60ch;
+  margin: 0 0 16px;
+}
+
+.philanthropy-note .btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.philanthropy-note .image {
+  margin-top: 48px;
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+  border: 1px solid var(--hairline-strong);
+}
+
+.philanthropy-note .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* split variant — two-column text + image side by side */
+.philanthropy-note.split .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.philanthropy-note.split .image { margin-top: 0; }
+
+@media (max-width: 920px) {
+  .philanthropy-note.split .container { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,90 @@
+/* Header — sticky brand bar with logo lockup, primary nav, and CTA */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgb(20 17 42 / 86%);
+  backdrop-filter: saturate(140%) blur(10px);
+  -webkit-backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid var(--walnut);
+}
+
+header nav {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 22px var(--gutter);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 32px;
+  align-items: center;
+}
+
+header .lockup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+header .lockup img {
+  width: 60px;
+  height: auto;
+}
+
+header .lockup .wordmark {
+  font-family: var(--serif-display);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--linen);
+}
+
+header .nav-links {
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+header .nav-links a {
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--linen-soft);
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+  transition: border-color 120ms, color 120ms;
+}
+
+header .nav-links a:hover {
+  color: var(--linen);
+  border-bottom-color: var(--walnut);
+}
+
+header .nav-cta {
+  font-size: 11px;
+  letter-spacing: var(--tracking-button);
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 12px 18px;
+  border: 1px solid var(--linen-faint);
+  color: var(--linen);
+  transition: background 160ms, color 160ms, border-color 160ms;
+}
+
+header .nav-cta:hover {
+  background: var(--linen);
+  color: var(--portico);
+  border-color: var(--linen);
+}
+
+@media (max-width: 760px) {
+  header nav {
+    grid-template-columns: auto auto;
+    gap: 16px;
+  }
+
+  header .nav-links { display: none; }
+}

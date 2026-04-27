@@ -1,0 +1,69 @@
+/* posture-quote — philanthropy.html posture-statement quote (mezzanine band)
+ * Lifted verbatim from stardust/prototypes/_design-system.css .band-mezzanine + .split,
+ * scoped under .posture-quote block.
+ */
+
+.posture-quote {
+  background: var(--mezzanine);
+  color: var(--linen);
+  border-top: 1px solid var(--walnut);
+  padding: var(--section-padding) var(--gutter);
+}
+
+.posture-quote .posture-quote-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.posture-quote .text .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: rgb(255 255 255 / 62%);
+  margin-bottom: 24px;
+}
+
+.posture-quote .text h2 {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  color: var(--linen);
+  margin: 0 0 24px;
+  letter-spacing: var(--tracking-display);
+}
+
+.posture-quote .text p {
+  color: rgb(255 255 255 / 86%);
+  font-size: var(--body-lg);
+  line-height: 1.5;
+  max-width: 60ch;
+  margin: 0;
+}
+
+.posture-quote .image {
+  aspect-ratio: 5 / 4;
+  overflow: hidden;
+  border: 1px solid var(--hairline-strong);
+}
+
+.posture-quote .image img,
+.posture-quote .image picture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 920px) {
+  .posture-quote .posture-quote-inner {
+    grid-template-columns: 1fr;
+  }
+}

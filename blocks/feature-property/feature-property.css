@@ -1,0 +1,79 @@
+/* feature-property — homepage 5fr/7fr image+text band */
+
+.feature-property {
+  padding: var(--section-padding) var(--gutter);
+  background: var(--portico);
+  border-top: 1px solid var(--hairline);
+}
+
+.feature-property .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.feature-property .feature-property-grid {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: clamp(32px, 4vw, 64px);
+  align-items: center;
+}
+
+.feature-property .text .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 24px;
+}
+
+.feature-property .text .hairline {
+  width: 80px;
+  height: 1px;
+  background: var(--walnut);
+  margin: 0 0 24px;
+}
+
+.feature-property .text h2 {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0;
+}
+
+.feature-property .text p {
+  margin-top: 24px;
+  color: var(--linen-soft);
+  font-size: var(--body-lg);
+  line-height: 1.5;
+  max-width: 50ch;
+}
+
+.feature-property .text .btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.feature-property .image {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.feature-property .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 920px) {
+  .feature-property .feature-property-grid { grid-template-columns: 1fr; }
+}

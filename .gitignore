@@ -10,3 +10,7 @@ helix-importer-ui
 .wrangler
 .claude
 .env
+
+.hlx/.da-token.json
+
+content

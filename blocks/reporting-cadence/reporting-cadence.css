@@ -1,0 +1,84 @@
+/* Reporting Cadence — Mezzanine band schedule list (Management page) */
+
+.reporting-cadence {
+  background: var(--mezzanine);
+  color: var(--linen);
+  border-top: 1px solid var(--walnut);
+  padding: var(--section-padding) var(--gutter);
+}
+
+.reporting-cadence > * {
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.reporting-cadence .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: rgb(255 255 255 / 62%);
+  margin-bottom: 24px;
+}
+
+.reporting-cadence .reporting-cadence-title {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0 0 24px;
+  max-width: 22ch;
+}
+
+.reporting-cadence .reporting-cadence-list {
+  padding: 32px 0;
+}
+
+.reporting-cadence .reporting-cadence-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 32px;
+  padding: 20px 0;
+  border-top: 1px solid rgb(255 255 255 / 18%);
+  align-items: baseline;
+}
+
+.reporting-cadence .reporting-cadence-row:first-child {
+  border-top: 0;
+}
+
+.reporting-cadence .when {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: 22px;
+  color: var(--linen);
+}
+
+.reporting-cadence .what {
+  color: rgb(255 255 255 / 86%);
+  font-size: 16px;
+}
+
+.reporting-cadence .who {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 62%);
+  font-weight: 600;
+  justify-self: end;
+}
+
+@media (max-width: 760px) {
+  .reporting-cadence .reporting-cadence-row {
+    grid-template-columns: 1fr;
+  }
+
+  .reporting-cadence .who {
+    justify-self: start;
+  }
+}

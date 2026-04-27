@@ -1,0 +1,121 @@
+/* careers-excerpt — homepage two-column careers list */
+
+.careers-excerpt {
+  padding: var(--section-padding) var(--gutter);
+  background: var(--portico);
+  border-top: 1px solid var(--hairline);
+}
+
+.careers-excerpt .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.careers-excerpt .careers-grid {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.careers-excerpt .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 24px;
+}
+
+.careers-excerpt h2.section-title {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0 0 48px;
+}
+
+.careers-excerpt .career-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.careers-excerpt .career-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 32px;
+  align-items: center;
+  padding: 24px 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.careers-excerpt .career-row:last-child {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.careers-excerpt .career-row .title {
+  color: var(--linen);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.careers-excerpt .career-row .property {
+  color: var(--linen-muted);
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.careers-excerpt .career-row .arrow-link {
+  color: var(--linen);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.careers-excerpt .arrow {
+  width: 18px;
+  height: 1px;
+  background: currentcolor;
+  position: relative;
+  display: inline-block;
+}
+
+.careers-excerpt .arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -5px;
+  width: 10px;
+  height: 10px;
+  border-top: 1px solid currentcolor;
+  border-right: 1px solid currentcolor;
+  transform: rotate(45deg);
+}
+
+.careers-excerpt .side-body {
+  color: var(--linen-soft);
+  margin-top: 16px;
+  font-size: var(--body-lg);
+  line-height: 1.5;
+}
+
+.careers-excerpt .btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-top: 32px;
+}
+
+@media (max-width: 920px) {
+  .careers-excerpt .careers-grid { grid-template-columns: 1fr; }
+}

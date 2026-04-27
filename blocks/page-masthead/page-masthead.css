@@ -1,0 +1,55 @@
+/* page-masthead — standard page hero used by 10 pages */
+
+.page-masthead {
+  padding-top: clamp(120px, 16vw, 220px);
+  padding-bottom: clamp(96px, 11vw, 140px);
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+  background:
+    radial-gradient(1400px 700px at 90% -10%, rgb(109 107 139 / 20%), transparent 60%),
+    radial-gradient(900px 600px at -10% 110%, rgb(71 64 58 / 30%), transparent 70%),
+    var(--portico);
+}
+
+.page-masthead .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.page-masthead .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 24px;
+}
+
+.page-masthead .display {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: var(--heading-xxl);
+  line-height: var(--line-height-display);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0;
+  max-width: 22ch;
+}
+
+.page-masthead .lede {
+  margin-top: 32px;
+  font-size: var(--body-lg);
+  line-height: 1.45;
+  color: var(--linen-soft);
+  max-width: 56ch;
+}
+
+.page-masthead .btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-top: 48px;
+}

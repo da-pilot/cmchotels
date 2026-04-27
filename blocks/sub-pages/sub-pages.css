@@ -1,0 +1,110 @@
+/* sub-pages — about-us sub-pages tile grid */
+
+.sub-pages {
+  padding: var(--section-padding) var(--gutter);
+  background: var(--portico);
+  border-top: 1px solid var(--hairline);
+}
+
+.sub-pages .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.sub-pages .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 24px;
+}
+
+.sub-pages h2.section-title {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0 0 24px;
+}
+
+.sub-pages .sub-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--walnut);
+  border: 1px solid var(--walnut);
+  margin-top: 56px;
+}
+
+.sub-pages .sub-page-tile {
+  background: var(--portico);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: background 200ms var(--ease-out);
+  color: var(--linen);
+  text-decoration: none;
+}
+
+.sub-pages .sub-page-tile:hover { background: var(--portico-glow); }
+
+.sub-pages .sub-page-tile h3 {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.1;
+  color: var(--linen);
+  margin: 0;
+}
+
+.sub-pages .sub-page-tile p {
+  color: var(--linen-soft);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.sub-pages .arrow-row {
+  margin-top: 12px;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--linen);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sub-pages .arrow {
+  width: 18px;
+  height: 1px;
+  background: currentcolor;
+  position: relative;
+  display: inline-block;
+}
+
+.sub-pages .arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -5px;
+  width: 10px;
+  height: 10px;
+  border-top: 1px solid currentcolor;
+  border-right: 1px solid currentcolor;
+  transform: rotate(45deg);
+}
+
+@media (max-width: 920px) {
+  .sub-pages .sub-page-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sub-pages .sub-page-tile { transition: none; }
+}

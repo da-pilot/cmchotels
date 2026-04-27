@@ -1,0 +1,34 @@
+/* cta-band — shared closing CTA across pages */
+
+.cta-band {
+  background: var(--portico-deep);
+  border-top: 1px solid var(--walnut);
+  padding: var(--section-padding) var(--gutter);
+  text-align: left;
+}
+
+.cta-band .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.cta-band .cta-band-headline h1,
+.cta-band .cta-band-headline h2,
+.cta-band .cta-band-headline h3 {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0 0 24px;
+  max-width: 22ch;
+}
+
+.cta-band .btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-top: 32px;
+}

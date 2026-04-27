@@ -1,0 +1,95 @@
+/* Footer — brand, link columns, contact, legal strip */
+
+footer {
+  background: var(--portico-deep);
+  color: var(--linen-soft);
+  padding: var(--spacing-xl) var(--gutter) var(--spacing-md);
+  border-top: 1px solid var(--walnut);
+  margin-top: 0;
+}
+
+footer .footer-container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+}
+
+footer .brand .lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+footer .brand .lockup img {
+  width: 56px;
+  height: auto;
+}
+
+footer .brand p {
+  margin-top: 20px;
+  font-size: var(--body-sm);
+  line-height: 1.5;
+  color: var(--linen-muted);
+  max-width: 38ch;
+}
+
+footer .col h4 {
+  font-family: var(--sans-body);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--linen);
+  margin: 0 0 16px;
+}
+
+footer .col ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+footer .col li {
+  font-size: var(--body-sm);
+  color: var(--linen-soft);
+  line-height: 1.4;
+}
+
+footer .col a {
+  color: var(--linen-soft);
+  transition: color 120ms;
+}
+
+footer .col a:hover {
+  color: var(--linen);
+}
+
+footer .legal {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: var(--spacing-md);
+  padding-top: 24px;
+  border-top: 1px solid var(--hairline);
+  font-size: var(--body-sm);
+  color: var(--linen-muted);
+}
+
+@media (max-width: 920px) {
+  footer .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  footer .footer-container {
+    grid-template-columns: 1fr;
+  }
+}

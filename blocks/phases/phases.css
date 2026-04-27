@@ -1,0 +1,83 @@
+/* Phases — numbered development lifecycle grid (Development page) */
+
+.phases {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--section-padding) var(--gutter);
+  border-top: 1px solid var(--hairline);
+}
+
+.phases .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 24px;
+}
+
+.phases .phases-title {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0 0 24px;
+}
+
+.phases .phases-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--walnut);
+  border: 1px solid var(--walnut);
+  margin-top: 56px;
+}
+
+.phases .phases-card {
+  background: var(--portico);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.phases .phases-num {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: 56px;
+  line-height: 1;
+  color: var(--walnut);
+  letter-spacing: -0.02em;
+}
+
+.phases .phases-card h3 {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.1;
+  color: var(--linen);
+  margin: 0;
+}
+
+.phases .phases-card p {
+  color: var(--linen-soft);
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+@media (max-width: 920px) {
+  .phases .phases-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .phases .phases-grid {
+    grid-template-columns: 1fr;
+  }
+}

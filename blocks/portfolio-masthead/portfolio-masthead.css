@@ -1,0 +1,55 @@
+/* portfolio-masthead — portfolio.html (statistic count-statement)
+ * Lifted verbatim from stardust/prototypes/portfolio.html .masthead + .count-statement,
+ * scoped under .portfolio-masthead.
+ */
+
+.portfolio-masthead {
+  border-top: none;
+  padding: clamp(120px, 16vw, 220px) var(--gutter) clamp(96px, 11vw, 140px);
+  background:
+    radial-gradient(1400px 700px at 90% -10%, rgb(109 107 139 / 20%), transparent 60%),
+    radial-gradient(900px 600px at -10% 110%, rgb(71 64 58 / 30%), transparent 70%),
+    var(--portico);
+}
+
+.portfolio-masthead .portfolio-masthead-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.portfolio-masthead .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 24px;
+}
+
+.portfolio-masthead .count-statement {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: clamp(72px, 11vw, 168px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--linen);
+  margin: 0;
+}
+
+.portfolio-masthead .count-statement .stop {
+  color: var(--walnut);
+}
+
+.portfolio-masthead .count-statement .num {
+  color: var(--linen);
+}
+
+.portfolio-masthead .lede {
+  font-size: var(--body-lg);
+  line-height: 1.45;
+  color: var(--linen-soft);
+  max-width: 60ch;
+  margin: clamp(40px, 5vw, 64px) 0 0;
+}

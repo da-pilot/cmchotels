@@ -1,0 +1,104 @@
+/* principals-excerpt — shared principal grid */
+
+.principals-excerpt {
+  padding: var(--section-padding) var(--gutter);
+  background: var(--portico);
+  border-top: 1px solid var(--hairline);
+}
+
+.principals-excerpt .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.principals-excerpt .flex-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.principals-excerpt .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 24px;
+}
+
+.principals-excerpt h2.section-title {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0;
+  max-width: 20ch;
+}
+
+.principals-excerpt .principal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.principals-excerpt .principal-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.principals-excerpt .principal-card .portrait {
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--hairline-strong);
+  overflow: hidden;
+}
+
+.principals-excerpt .principal-card .portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.principals-excerpt .principal-card .body {
+  padding: 20px 0 0;
+}
+
+.principals-excerpt .principal-card .name {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.1;
+  color: var(--linen);
+  margin: 0;
+}
+
+.principals-excerpt .principal-card .role {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--linen-muted);
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.principals-excerpt .principal-card p {
+  color: var(--linen-soft);
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 12px 0 0;
+}
+
+@media (max-width: 980px) {
+  .principals-excerpt .principal-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .principals-excerpt .principal-grid { grid-template-columns: 1fr; }
+}

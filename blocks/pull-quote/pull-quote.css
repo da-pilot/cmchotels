@@ -1,0 +1,36 @@
+/* pull-quote — striving-for-excellence.html large quote panel
+ * Lifted verbatim from stardust/prototypes/striving-for-excellence.html .pull-quote,
+ * scoped under .pull-quote block.
+ */
+
+.pull-quote {
+  padding: clamp(96px, 11vw, 140px) var(--gutter);
+  background: var(--portico-deep);
+  border-top: 1px solid var(--walnut);
+}
+
+.pull-quote .pull-quote-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.pull-quote blockquote {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: clamp(32px, 4.4vw, 56px);
+  line-height: 1.15;
+  color: var(--linen);
+  margin: 0;
+  max-width: 22ch;
+  letter-spacing: -0.005em;
+}
+
+.pull-quote cite {
+  display: block;
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--linen-muted);
+  margin-top: 32px;
+}

@@ -1,18 +1,272 @@
-/* Edge Delivery default decoration */
-main > div,
-.has-template,
-div[data-status] {
-  display: none;
+/* ========================================================================
+ * CMC Hotels — global styles
+ * Tokens lifted from stardust prototypes' :root (authoritative).
+ * Brand: stardust/brand-profile.json (Portico aubergine substrate, Linen
+ * reversed type, Roboto Condensed display + Source Sans 3 body).
+ * ====================================================================== */
+
+/* --- Self-hosted brand fonts (latin-only variable woff2) ---------------- */
+
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("/styles/fonts/source-sans-3-variable.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
 }
 
-main div.section {
-  display: unset;
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("/styles/fonts/roboto-condensed-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
 }
+
+/* --- Metric-matched fallback for body sans (zero CLS on font swap) ------
+ * Override the local "Arial" with metric values calibrated to Source Sans 3.
+ * Any reference to the Arial family in a font stack picks up these metrics
+ * site-wide — no per-block changes needed. */
+
+@font-face {
+  font-family: "Arial";
+  src: local("Arial");
+  size-adjust: 105%;
+  ascent-override: 95.05%;
+  descent-override: 26.39%;
+  line-gap-override: 0%;
+}
+
+/* --- Brand tokens ------------------------------------------------------- */
+
+:root {
+  /* Surfaces + ink */
+  --portico: #1e1a3e;
+  --portico-deep: #14112a;
+  --portico-glow: #2a2557;
+  --mezzanine: #6d6b8b;
+  --ledger: #515070;
+  --linen: #fff;
+  --linen-soft: rgb(255 255 255 / 72%);
+  --linen-muted: rgb(255 255 255 / 45%);
+  --linen-faint: rgb(255 255 255 / 22%);
+  --walnut: #47403a;
+  --hairline: rgb(255 255 255 / 8%);
+  --hairline-strong: rgb(255 255 255 / 16%);
+
+  /* Type stacks — body defaults to system Arial; brand fonts swap in via body.session */
+  --serif-display: "Roboto Condensed", "Helvetica Neue", arial, sans-serif;
+  --sans-body: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", arial, sans-serif;
+
+  /* Type scale (clamp-based) */
+  --heading-xxl: clamp(56px, 8vw, 116px);
+  --heading-xl: clamp(40px, 5.4vw, 80px);
+  --heading-lg: clamp(28px, 3.4vw, 48px);
+  --heading-md: clamp(22px, 2vw, 28px);
+  --body-lg: clamp(18px, 1.6vw, 22px);
+  --body: 17px;
+  --body-sm: 14px;
+  --label: 11px;
+
+  --line-height-display: 1.02;
+  --line-height-heading: 1.08;
+  --line-height-body: 1.55;
+  --tracking-eyebrow: 0.28em;
+  --tracking-button: 0.22em;
+  --tracking-display: -0.012em;
+
+  /* Spacing scale */
+  --spacing-xs: 8px;
+  --spacing-sm: 16px;
+  --spacing-md: 32px;
+  --spacing-lg: 64px;
+  --spacing-xl: 96px;
+  --spacing-2xl: 160px;
+
+  --section-padding: clamp(96px, 11vw, 160px);
+  --gutter: clamp(20px, 4vw, 48px);
+  --max-width: 1240px;
+  --radius: 0px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* --- Reset -------------------------------------------------------------- */
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--portico);
+  color: var(--linen-soft);
+  font-family: arial, sans-serif;     /* metric-matched Arial first paint */
+  font-size: var(--body);
+  line-height: var(--line-height-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+body.session {
+  font-family: var(--sans-body);      /* swap to brand sans once decorated */
+}
+
+h1, h2, h3, h4, h5, h6, p, figure, blockquote, ul, ol { margin: 0; }
+
+ul, ol { padding: 0; list-style: none; }
+
+img, picture, svg { max-width: 100%; display: block; }
+
+a { color: inherit; text-decoration: none; }
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--linen);
+  color: var(--portico);
+}
+
+/* --- EDS section scaffold ---------------------------------------------- */
+
+main > div,
+.has-template,
+div[data-status] { display: none; }
+
+main .section { display: block; }
+
+main .section > .default-content,
+main .section > .block-content { display: block; }
+
+/* --- Sidekick chrome --------------------------------------------------- */
 
 aem-sidekick {
   opacity: 0;
+}
 
-  &[open="true"].is-ready {
-    opacity: 1;
+aem-sidekick[open="true"].is-ready {
+  opacity: 1;
+}
+
+/* ========================================================================
+ * Global button system
+ * Author CTAs in the EDS content page as:
+ *   <strong><a>...</a></strong>            → .btn.btn-primary
+ *   <em><a>...</a></em>                    → .btn.btn-secondary
+ *   <em><strong><a>...</a></strong></em>   → .btn.btn-accent
+ * The decorateButton() decorator in scripts/ak.js applies the classes.
+ * Block JS just clones the cell anchors; do NOT manufacture button anchors.
+ * ====================================================================== */
+
+a.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 26px;
+  font-family: var(--sans-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: var(--tracking-button);
+  text-transform: uppercase;
+  color: var(--linen);
+  background: transparent;
+  border: 1px solid transparent;
+  transition:
+    background 0.25s var(--ease-out),
+    color 0.25s var(--ease-out),
+    border-color 0.25s var(--ease-out),
+    transform 0.25s var(--ease-out);
+}
+
+/* Primary — Linen-on-Portico fill (the brand's loudest CTA) */
+a.btn-primary {
+  background: var(--linen);
+  color: var(--portico);
+  border-color: var(--linen);
+}
+
+a.btn-primary:hover {
+  background: transparent;
+  color: var(--linen);
+  border-color: var(--linen);
+}
+
+/* Secondary — outlined; color-aware (light surfaces below) */
+a.btn-secondary {
+  background: transparent;
+  color: var(--linen);
+  border-color: var(--hairline-strong);
+}
+
+a.btn-secondary:hover {
+  border-color: var(--linen);
+  background: rgb(255 255 255 / 5%);
+}
+
+/* Accent — reserved (rare) */
+a.btn-accent {
+  background: var(--walnut);
+  color: var(--linen);
+  border-color: var(--walnut);
+}
+
+a.btn-accent:hover {
+  background: transparent;
+  border-color: var(--walnut);
+  color: var(--linen);
+}
+
+/* Negative — destructive (rare) */
+a.btn-negative {
+  background: transparent;
+  color: var(--linen);
+  border-color: var(--walnut);
+}
+
+/* Outline modifier */
+a.btn-outline {
+  background: transparent;
+}
+
+/* Trailing arrow on primary/accent */
+a.btn-primary::after,
+a.btn-accent::after {
+  content: "→";
+  font-weight: 600;
+  transition: transform 0.3s var(--ease-out);
+}
+
+a.btn-primary:hover::after,
+a.btn-accent:hover::after {
+  transform: translateX(4px);
+}
+
+/* Group of 2+ buttons in the same parent */
+.btn-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  a.btn,
+  a.btn-primary::after,
+  a.btn-accent::after {
+    transition: none;
   }
+
+  html { scroll-behavior: auto; }
 }

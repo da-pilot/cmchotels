@@ -1,0 +1,92 @@
+/* timeline — history.html vertical timeline of milestones
+ * Lifted verbatim from stardust/prototypes/history.html .timeline,
+ * scoped under .timeline block.
+ */
+
+.timeline {
+  padding: var(--section-padding) var(--gutter);
+}
+
+.timeline .timeline-inner {
+  position: relative;
+  max-width: 920px;
+  margin: 0 auto;
+  padding-left: 80px;
+}
+
+.timeline .timeline-inner::before {
+  content: "";
+  position: absolute;
+  left: 32px;
+  top: 12px;
+  bottom: 12px;
+  width: 1px;
+  background: var(--walnut);
+}
+
+.timeline .timeline-entry {
+  position: relative;
+  padding: 48px 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.timeline .timeline-entry:first-child {
+  border-top: none;
+  padding-top: 16px;
+}
+
+.timeline .timeline-entry::before {
+  content: "";
+  position: absolute;
+  left: -52px;
+  top: 56px;
+  width: 9px;
+  height: 9px;
+  background: var(--walnut);
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--portico);
+}
+
+.timeline .timeline-entry:first-child::before { top: 24px; }
+
+.timeline .year {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1;
+  color: var(--linen);
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.timeline .timeline-entry h3 {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.15;
+  color: var(--linen);
+  margin: 0 0 8px;
+}
+
+.timeline .timeline-entry p {
+  color: var(--linen-soft);
+  margin: 0;
+  max-width: 56ch;
+}
+
+.timeline .timeline-entry .meta-tag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--linen-muted);
+  padding: 4px 10px;
+  border: 1px solid var(--walnut);
+  margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+  .timeline .timeline-inner { padding-left: 56px; }
+  .timeline .timeline-inner::before { left: 16px; }
+  .timeline .timeline-entry::before { left: -44px; }
+}

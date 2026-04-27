@@ -1,0 +1,161 @@
+/* form — contact-us form section */
+
+.form {
+  padding: var(--section-padding) var(--gutter);
+  background: var(--portico);
+  border-top: 1px solid var(--hairline);
+}
+
+.form .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.form .form-grid {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: clamp(48px, 6vw, 96px);
+  align-items: start;
+}
+
+@media (max-width: 920px) {
+  .form .form-grid { grid-template-columns: 1fr; }
+}
+
+/* Form card */
+.form .form-card {
+  background: var(--linen);
+  color: var(--portico);
+  padding: 40px;
+  border: 1px solid var(--walnut);
+}
+
+.form .form-card .h {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+  color: var(--portico);
+  margin: 0 0 12px;
+}
+
+.form .form-card .sub {
+  color: rgb(30 26 62 / 70%);
+  margin: 0 0 32px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.form .form-card .field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.form .form-card label {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgb(30 26 62 / 60%);
+  font-weight: 600;
+}
+
+.form .form-card input,
+.form .form-card select,
+.form .form-card textarea {
+  font-family: var(--sans-body);
+  font-size: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--walnut);
+  background: var(--linen);
+  color: var(--portico);
+  border-radius: 0;
+}
+
+.form .form-card input:focus,
+.form .form-card select:focus,
+.form .form-card textarea:focus {
+  outline: 2px solid var(--portico);
+  outline-offset: 1px;
+}
+
+.form .form-card textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.form .form-card button {
+  font-family: var(--sans-body);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 18px 28px;
+  background: var(--portico);
+  color: var(--linen);
+  border: 0;
+  cursor: pointer;
+  transition: background 200ms var(--ease-out);
+}
+
+.form .form-card button:hover { background: var(--portico-glow); }
+
+/* Side panel */
+.form .side .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 16px;
+}
+
+.form .side h3 {
+  font-family: var(--sans-body);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--linen);
+  margin: 0 0 16px;
+}
+
+.form .side .group {
+  padding: 20px 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.form .side .group:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.form .side .group .role {
+  font-family: var(--serif-display);
+  font-size: 22px;
+  color: var(--linen);
+  margin: 0 0 4px;
+}
+
+.form .side .group p {
+  margin: 0;
+  color: var(--linen-soft);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.form .side .group a {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--linen);
+  border-bottom: 1px solid var(--walnut);
+  padding-bottom: 2px;
+  font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .form .form-card button { transition: none; }
+}

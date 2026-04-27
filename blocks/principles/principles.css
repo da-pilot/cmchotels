@@ -1,0 +1,72 @@
+/* principles — striving-for-excellence.html numbered principles list
+ * Lifted verbatim from stardust/prototypes/striving-for-excellence.html .principle,
+ * scoped under .principles block.
+ */
+
+.principles {
+  padding: var(--section-padding) var(--gutter);
+}
+
+.principles .principles-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.principles .principle {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 48px;
+  align-items: start;
+  padding: 48px 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.principles .principle:last-child {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.principles .principle .num {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: clamp(72px, 9vw, 140px);
+  line-height: 0.9;
+  color: var(--walnut);
+  letter-spacing: -0.02em;
+  min-width: 1.5em;
+}
+
+.principles .principle .text h3 {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.1;
+  color: var(--linen);
+  letter-spacing: var(--tracking-display);
+  margin: 0 0 16px;
+}
+
+.principles .principle .text p {
+  color: var(--linen-soft);
+  font-size: var(--body-lg);
+  line-height: 1.5;
+  max-width: 60ch;
+  margin: 0;
+}
+
+.principles .principle .text .tag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--linen-muted);
+  padding: 4px 10px;
+  border: 1px solid var(--walnut);
+  margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+  .principles .principle {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

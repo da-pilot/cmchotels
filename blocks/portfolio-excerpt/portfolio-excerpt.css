@@ -1,0 +1,104 @@
+/* portfolio-excerpt — shared property grid */
+
+.portfolio-excerpt {
+  padding: var(--section-padding) var(--gutter);
+  background: var(--portico);
+  border-top: 1px solid var(--hairline);
+}
+
+.portfolio-excerpt .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.portfolio-excerpt .flex-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.portfolio-excerpt .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin-bottom: 24px;
+}
+
+.portfolio-excerpt h2.section-title {
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: var(--heading-xl);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--tracking-display);
+  color: var(--linen);
+  margin: 0;
+  max-width: 18ch;
+}
+
+.portfolio-excerpt .property-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.portfolio-excerpt .property-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--linen);
+  color: var(--portico);
+  border: 1px solid var(--walnut);
+}
+
+.portfolio-excerpt .property-card .image {
+  aspect-ratio: 4 / 3;
+  border-bottom: 1px solid var(--walnut);
+  overflow: hidden;
+}
+
+.portfolio-excerpt .property-card .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.portfolio-excerpt .property-card .body {
+  padding: 20px 22px 24px;
+}
+
+.portfolio-excerpt .property-card .meta-line {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgb(30 26 62 / 55%);
+  font-weight: 600;
+}
+
+.portfolio-excerpt .property-card h3 {
+  color: var(--portico);
+  font-family: var(--serif-display);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.15;
+  margin: 8px 0 6px;
+}
+
+.portfolio-excerpt .property-card .city {
+  font-size: 13px;
+  color: rgb(30 26 62 / 60%);
+}
+
+@media (max-width: 1100px) {
+  .portfolio-excerpt .property-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .portfolio-excerpt .property-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,86 @@
+/* home-masthead — homepage typographic hero */
+
+.home-masthead {
+  padding-top: clamp(120px, 16vw, 220px);
+  padding-bottom: clamp(96px, 11vw, 140px);
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+  background:
+    radial-gradient(1400px 700px at 90% -10%, rgb(109 107 139 / 20%), transparent 60%),
+    radial-gradient(900px 600px at -10% 110%, rgb(71 64 58 / 30%), transparent 70%),
+    var(--portico);
+}
+
+.home-masthead .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.home-masthead .eyebrow {
+  display: block;
+  font-family: var(--sans-body);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+  font-size: var(--label);
+  font-weight: 600;
+  color: var(--linen-muted);
+  margin: 0 0 24px;
+}
+
+.home-masthead .verb-statement {
+  font-family: var(--serif-display);
+  font-weight: 300;
+  font-size: clamp(64px, 10vw, 156px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--linen);
+  margin: 0;
+}
+
+.home-masthead .verb-statement .stop { color: var(--walnut); }
+.home-masthead .verb-statement .word { display: block; }
+.home-masthead .verb-statement .word + .word { margin-top: -0.02em; }
+
+.home-masthead .lede-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: end;
+  margin-top: clamp(56px, 7vw, 100px);
+}
+
+.home-masthead .lede-row .lede {
+  font-size: clamp(20px, 2vw, 28px);
+  line-height: 1.4;
+  max-width: 50ch;
+  color: var(--linen-soft);
+  margin: 0;
+}
+
+.home-masthead .lede-row .actions {
+  justify-self: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.home-masthead .meta {
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+  margin-top: clamp(48px, 6vw, 80px);
+  padding-top: 32px;
+  border-top: 1px solid var(--hairline-strong);
+  color: var(--linen-muted);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.home-masthead .meta b { color: var(--linen); font-weight: 600; }
+
+@media (max-width: 920px) {
+  .home-masthead .lede-row { grid-template-columns: 1fr; align-items: start; }
+  .home-masthead .lede-row .actions { justify-self: start; }
+}

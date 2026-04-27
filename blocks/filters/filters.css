@@ -1,0 +1,65 @@
+/* filters — portfolio.html filter bar with chip controls
+ * Lifted verbatim from stardust/prototypes/portfolio.html .filters,
+ * scoped under .filters block.
+ */
+
+.filters {
+  padding: 32px var(--gutter);
+  border-top: 1px solid var(--walnut);
+  border-bottom: 1px solid var(--walnut);
+  position: sticky;
+  top: 80px;
+  z-index: 40;
+  background: rgb(20 17 42 / 92%);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.filters .filters-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filters .group {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filters .group-label {
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--linen-muted);
+  font-weight: 600;
+}
+
+.filters .chip {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 8px 12px;
+  border: 1px solid var(--walnut);
+  color: var(--linen-soft);
+  cursor: pointer;
+  transition: all 160ms;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 600;
+}
+
+.filters .chip:hover,
+.filters .chip.active {
+  background: var(--linen);
+  color: var(--portico);
+  border-color: var(--linen);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .filters .chip { transition: none; }
+}
