@@ -1,0 +1,404 @@
+{
+  "_provenance": {
+    "generated_by": "brand",
+    "date": "2026-04-27",
+    "source": "https://cmchotels.com/",
+    "extraction_method": "Playwright (Chromium, 1440x900 @ 2x DPR, networkidle + 1.5s settle); pixel sampling on hero + fullpage screenshots via PIL; computed-style walk over headings, body, paragraphs, italics, CTAs, sections, header logos, meta tags, icon links, hero copy, and nav links",
+    "synthesized_inputs": [
+      "color.use fields — descriptive of CURRENT production cmchotels.com would put Linen (#FFFFFF) as the primary content surface. The designer's .impeccable.md (authored 2026-04-27) inverts this: no-white-pages rule promotes Portico Aubergine to substrate and demotes Linen to inset/card-only. The use fields below reflect the redesign intent, not the current state.",
+      "logo.donts and logo.clearSpace — no documented logo guideline was published on cmchotels.com; rules inferred from common hospitality-mark conventions and reading of the white-on-dark wordmark",
+      "voice.examples.do — paraphrased from live homepage and About copy; the live site's surface copy is sparse, so half the entries were composed in the same register rather than transcribed verbatim",
+      "voice.examples.dont — composed by the assistant to contrast with the brand's restrained B2B register",
+      "tone.writingGoals — inferred from sitemap (About/History/Striving for Excellence/Philanthropy/Principals; Management/Development/Construction); not labelled as such on the source site",
+      "personas — composed from extracted positioning (B2B hospitality investment firm targeting hotel-owner partners and franchise brands); the live site has no personas page",
+      "contentPillars — derived from the site's primary nav structure (About / What We Do / Portfolio / Careers); pillar descriptions are inferred",
+      "spacing scale — site uses UIkit framework defaults (--uk-breakpoint-* CSS variables found); scale below is the assistant's standardisation, not a brand-documented scale",
+      "componentStyle.borderRadius — site has no consistent radius signature; default of 0px (sharp) chosen to match the existing flat WordPress theme",
+      "motifs — inferred from the live page's visual gestures (full-bleed property hero, dark navigation band, thin warm-toned divider, white photo-card panels); not catalogued on source",
+      "color names (Portico, Mezzanine, Ledger, Linen, Walnut) — assistant-coined brand-native role names rooted in hospitality vocabulary; the source site labels nothing",
+      "voice.character / voice.traits / voice.antiTraits / voice.rules — synthesized from the register of the extracted body copy (corporate B2B hospitality, third-person, restrained); not documented on source",
+      "photography section — extrapolated from the homepage's single Westin exterior render and one lobby photo; no photography guideline was published on the source"
+    ],
+    "screenshots": [
+      "/tmp/cmc-scratch/hero.png",
+      "/tmp/cmc-scratch/fullpage.png"
+    ],
+    "note": "Extracted from the current production cmchotels.com — a dated WordPress site (WP 5.6.17, yootheme) the company plans to refresh. The profile captures what the site visually communicates today, not an aspirational target. Use it as the honest baseline for the redesign."
+  },
+
+  "_divergence": {
+    "toolkit_version": "v0.5.1",
+    "seed": {
+      "decade": null,
+      "craft": null,
+      "register": null,
+      "ground": null,
+      "picked_by": "not-applicable",
+      "overrides": [],
+      "hash_input": null
+    },
+    "font_deck": null,
+    "palette_source": {
+      "method": "extracted-from-source",
+      "library_version": null,
+      "library_source": null,
+      "description_used": null,
+      "classification": {
+        "energy": null,
+        "contrast": null,
+        "saturation_level": null,
+        "hue_bias": null,
+        "ground_family": null
+      },
+      "candidates_shown": [],
+      "recommended_index": null,
+      "picked_index": null,
+      "picked_palette_name": null,
+      "picked_palette_source": null
+    },
+    "anti_toolbox_count": 1,
+    "anti_toolbox_hits": [
+      "UPPERCASE condensed sans as the primary display register"
+    ],
+    "divergence_justifications": [
+      {
+        "move": "UPPERCASE condensed sans as the primary display register",
+        "reason": "Extracted from source — cmchotels.com production CSS sets headings to Roboto Condensed 600, uppercase, letter-spacing 3px. This is the brand's actual current type system, not an assistant injection. The redesign may move away from it; capturing it here keeps the baseline honest."
+      }
+    ],
+    "off_toolbox_moves": [],
+    "references_used": [
+      {
+        "source": "https://cmchotels.com/",
+        "kind": "marketing-site",
+        "trends_extracted": [],
+        "trend_tags": {}
+      }
+    ],
+    "divergence_warning": false
+  },
+
+  "name": "CMC Hotels",
+  "philosophy": "A Raleigh-based hospitality investment and management group developing, acquiring, repositioning, and operating upscale limited-service, extended-stay, and full-service hotels — brand-aligned with major flags (Marriott, Westin, Hilton, IHG) while running properties that consistently exceed their owners' financial and operational expectations.",
+
+  "logo": {
+    "path": "stardust/assets/logo.png",
+    "format": "png",
+    "source": "img-tag",
+    "variants": [
+      {
+        "name": "white wordmark on dark",
+        "path": "stardust/assets/logo.png",
+        "usage": "the only logo asset retrievable from the production site — appears on the deep purple navigation. A dark/inked variant is implied but not published; the redesign should commission both."
+      }
+    ],
+    "clearSpace": "Reserve clear space equal to the cap-height of the wordmark on all sides. Never crop the descender of the 'C' counters.",
+    "donts": [
+      "Do not place on a background lighter than mid-grey without commissioning a dark variant first",
+      "Do not stretch, skew, or recolor the wordmark; the current asset is a low-resolution PNG and the redesign should re-issue it as SVG before any production use",
+      "Do not lock the wordmark to a property name or franchise mark without explicit franchise permission"
+    ]
+  },
+
+  "colors": {
+    "primary": [
+      {
+        "name": "Portico Aubergine",
+        "hex": "#1E1A3E",
+        "pantone": null,
+        "role": "Portico",
+        "use": "PRIMARY page ground. Default substrate for whole pages and full-bleed sections — not just navigation. Reversed type (Linen at full or 70% opacity) sits on top. The redesign's signature substrate; replaces the production site's white default per .impeccable.md no-white-pages rule."
+      },
+      {
+        "name": "Mezzanine Lavender",
+        "hex": "#6D6B8B",
+        "pantone": null,
+        "role": "Mezzanine",
+        "use": "Secondary page ground for sections that need to breathe and shift register without leaving the brand family. Use between Portico-dark editorial zones and any restrained content panel. Replaces white as a 'lighter' option."
+      },
+      {
+        "name": "Ledger Mauve",
+        "hex": "#515070",
+        "pantone": null,
+        "role": "Ledger",
+        "use": "Body ink on Linen surfaces (inset cards, photo mounts); numerals and metadata. Also acceptable as a tinted neutral page ground for short, dense content sections (principals, contact)."
+      },
+      {
+        "name": "Linen",
+        "hex": "#FFFFFF",
+        "pantone": null,
+        "role": "Linen",
+        "use": "RESTRICTED. Inset cards, photography mounts, and property-detail leaves where photo contrast must be maximised. Never the page body background. Reversed Linen on Portico is the dominant text relationship."
+      },
+      {
+        "name": "Walnut",
+        "hex": "#47403A",
+        "pantone": null,
+        "role": "Walnut",
+        "use": "Subtle warm hairline divider between Portico and any inset surface. Sampled from the thin warm-toned line beneath the production navigation; preserved as a restrained accent."
+      }
+    ],
+    "secondary": [],
+    "web": [
+      {
+        "name": "Ledger on Linen",
+        "hex": "#515070",
+        "role": "Ledger",
+        "use": "body copy"
+      },
+      {
+        "name": "Linen on Portico",
+        "hex": "#FFFFFFB3",
+        "role": "Linen",
+        "use": "body copy reversed on dark — the production site renders white at 70% opacity on Portico for paragraph copy"
+      }
+    ],
+    "gradients": []
+  },
+
+  "componentStyle": {
+    "borderRadius": {
+      "default": "0px",
+      "usage": "The current site is uniformly sharp-cornered — buttons, cards, photos all square. Captured as the brand's current signature. The redesign may introduce a softer signature radius; flag it as an evolution, not a faithful capture."
+    },
+    "maxWidth": "1200px",
+    "pagePadding": "32px",
+    "navbarHeight": "70px",
+    "buttons": {
+      "patterns": [
+        {
+          "name": "Site-default link (the only CTA pattern present)",
+          "style": "Inline text link in nav case (uppercase, Source Sans Pro, weight 600, letter-spacing 3px, color Linen on Portico). The production site has no rendered button-shaped CTAs on the homepage — interaction is text-link based. The redesign should introduce a real primary button.",
+          "example": "ABOUT US"
+        }
+      ],
+      "dualCTA": null
+    }
+  },
+
+  "motifs": [
+    {
+      "name": "Full-bleed property hero",
+      "description": "The masthead surrenders the entire viewport to a single architectural rendering of a managed property (currently the Westin exterior). Sky-to-street, no overlay text, no gradient — the building speaks for itself.",
+      "usage": "Use on the homepage masthead and on individual property pages. Never crop tighter than ground-floor-to-roofline; never crowd with foreground UI."
+    },
+    {
+      "name": "Walnut hairline divider",
+      "description": "A single 1–2px warm-toned line (~#47403A) sits between the dark navigation band and the photographic hero. Quiet, almost subliminal — a moulding-line, not a stripe.",
+      "usage": "Use to mark transitions between Portico-dark zones and photography. Do not thicken into a visible band; the restraint is the point."
+    },
+    {
+      "name": "Mezzanine panel band",
+      "description": "A horizontal Mezzanine-Lavender band breaks the page rhythm and hosts a single short statement and a single supporting photo. The band has no headers or chrome — just one paragraph and one image, side by side.",
+      "usage": "Use sparingly — once per page maximum — to slow the reader down between portfolio sections."
+    }
+  ],
+
+  "typography": {
+    "heading": {
+      "family": "Roboto Condensed",
+      "weights": ["600"],
+      "lineHeight": 1.2,
+      "letterSpacing": "3px",
+      "usage": "H1 wordmark and primary display headings — set in 600, UPPERCASE, 3px tracked. This is the production site's signature display register; capture honestly. The redesign will likely loosen the tracking and re-evaluate the all-caps default."
+    },
+    "subheading": {
+      "family": "Source Sans Pro",
+      "weight": "600",
+      "usage": "H2 and band-titles — uppercase, 3px tracked, weight 600. Reads as 'eyebrow-as-headline' — the brand barely distinguishes display from eyebrow."
+    },
+    "body": {
+      "family": "Source Sans Pro",
+      "weight": "400",
+      "opacity": 0.7,
+      "usage": "All body copy — 17px / 25.5px line-height. On dark surfaces, body is rendered at 70% white (rgba(255,255,255,0.7)); on light, body is the Ledger Mauve ink #515070. The 70% opacity is a deliberate softening — capture verbatim."
+    },
+    "accent": {
+      "family": "Source Sans Pro",
+      "weight": "600",
+      "usage": "No italic or alternate-face accent is present in the current site. Bold weight is the only emphasis device."
+    },
+    "eyebrow": {
+      "family": "Source Sans Pro",
+      "weight": "600",
+      "transform": "uppercase",
+      "usage": "Section eyebrows — same recipe as subheadings (600, uppercase, 3px tracked). The lack of differentiation between eyebrow and heading is part of the current brand's flatness; the refresh should introduce hierarchy."
+    },
+    "button": {
+      "family": "Source Sans Pro",
+      "weight": "600",
+      "usage": "Nav links and the few text-link CTAs — uppercase, 3px tracked. No filled button pattern exists on the current homepage."
+    },
+    "rules": [
+      "All headlines and eyebrows are UPPERCASE with 3px letter-spacing — captured as the brand's current signature, flagged for review in the redesign.",
+      "Body copy on dark surfaces is rendered at 70% opacity, never full white — preserves the muted, considered tone.",
+      "No italic, no alternate face, no display accent. Restraint is enforced."
+    ]
+  },
+
+  "photography": {
+    "style": "Architectural exteriors and interior renderings of managed and developed properties. Wide-angle, daylight, blue-hour or bright-overcast — never night neon. The buildings are the heroes; people, when present, are scale figures, not subjects. One supporting interior shot per page (currently a lobby with red leather chairs).",
+    "rules": [
+      "Wide-angle property exteriors at ground-to-roofline scale — show the whole building",
+      "Daylight only; cool blue skies preferred",
+      "Architectural rendering quality (clean facades, no construction debris); the site mixes renders and photographs interchangeably",
+      "Interior shots show lobby, lounge, and dining — the public-facing programmed spaces — never guest rooms",
+      "Vehicles and figures are scale-references, not subjects",
+      "Crop to include foreground sidewalk, street trees, and porte-cochère canopy when possible"
+    ],
+    "donts": [
+      "No tight close-ups of details or textures",
+      "No people-first shots (smiling guests, hands holding cocktails, etc.)",
+      "No food/beverage close-ups",
+      "No drone-overhead shots",
+      "No black-and-white treatment"
+    ],
+    "social": "Not currently active — the production site has no social-grid widgets and no social links in the footer. Content pillar exists but not surfaced."
+  },
+
+  "voice": {
+    "character": "B2B hospitality professional. Speaks to hotel owners, franchise partners, lenders, and capital markets — not to overnight guests. Plain, restrained, and measured; relies on category nouns and operational verbs (acquisition, repositioning, management, construction, philanthropy) rather than emotional adjectives.",
+    "traits": [
+      "Restrained",
+      "Operational",
+      "Civic (Raleigh-rooted)",
+      "Specific (names properties, names flags, names markets)",
+      "Plain-spoken"
+    ],
+    "antiTraits": [
+      "Effusive",
+      "Lifestyle-marketing",
+      "Influencer-tonal",
+      "Aspirational-fluffy",
+      "Generic-luxury",
+      "Exclamation-heavy"
+    ],
+    "examples": {
+      "do": [
+        {
+          "text": "We are a Raleigh, NC-based company, specializing in the development, acquisition, repositioning, and management of upscale limited-service, extended-stay, and full-service hotels.",
+          "context": "First sentence of the homepage. Names the city, the four operational verbs, and the three product categories — no adjectives carrying emotional weight. This is the brand's voice baseline."
+        },
+        {
+          "text": "Our properties are leaders in the market, consistently exceeding operational and financial expectations, as well as the guests' high standard of hospitality.",
+          "context": "Pivots from what we do to what we deliver — operational + financial + guest experience as a triple, in that order. Owners read this and understand the priorities."
+        },
+        {
+          "text": "Striving for excellence in every property we touch — from a 110-key Hampton through a full-service Westin.",
+          "context": "Composed in the same register: the proof is in named brands and key counts, not adjectives."
+        },
+        {
+          "text": "Management. Development. Construction.",
+          "context": "Composed in the same register: the brand's three operating disciplines, named flatly. No verb in sight."
+        }
+      ],
+      "dont": [
+        {
+          "text": "Welcome to CMC Hotels, where every stay is an unforgettable journey crafted with passion!",
+          "context": "Lifestyle-guest-facing register. CMC's audience is the owner and the partner, not the overnight traveller."
+        },
+        {
+          "text": "Our beloved family of hotels is thoughtfully curated to delight guests at every touchpoint.",
+          "context": "Marketing-adjective stack (beloved, thoughtfully, curated, delight) — the opposite of the brand's plain operational voice."
+        },
+        {
+          "text": "Let's create magic together!",
+          "context": "Influencer cadence and exclamation; reads as cosmetic startup, not a hospitality investment firm."
+        }
+      ]
+    },
+    "rules": [
+      "Lead with verbs of action, not adjectives of feeling — develop, acquire, reposition, manage, operate, construct.",
+      "Name flags and properties specifically (Westin, Hampton, Hilton Garden Inn) — the names do the credibility work.",
+      "Locate everything geographically — Raleigh, Cary, the Carolinas, the Southeast — the brand is regionally rooted, not nationally aspirational.",
+      "Quantify when possible — keys, square footage, year, market size — numbers carry more weight than emotion.",
+      "Address the owner-and-partner reader, not the guest. The guest is downstream of the work.",
+      "No exclamation points outside of literal quotes from people.",
+      "Avoid the marketing-adjective stack: artisanal, crafted, premium, curated, beloved, cozy, warm, inviting, thoughtfully, delightfully, lovingly, uncompromising, bespoke."
+    ]
+  },
+
+  "tone": {
+    "description": "One register across the site, calibrated for trust rather than excitement. The voice does not modulate between marketing pages and corporate pages — both are written for the same owner-partner reader. Tone tightens (more numbers, less prose) on portfolio and what-we-do pages; loosens slightly (a single first-person sentence) on principals and history pages.",
+    "writingGoals": [
+      {
+        "goal": "To Establish Credibility",
+        "description": "On every page, name a real property, a real flag, a real market, a real number. Specifics over claims. The reader is evaluating whether to entrust capital or a franchise relationship; they verify by recognising names."
+      },
+      {
+        "goal": "To Demonstrate Operational Range",
+        "description": "Across the site, show the four verbs (develop, acquire, reposition, manage) and the three categories (limited-service, extended-stay, full-service) consistently. The reader needs to understand the firm's full operating envelope."
+      },
+      {
+        "goal": "To Locate the Brand Geographically",
+        "description": "Reaffirm Raleigh / Cary / the Southeast regularly — without it the brand reads as anywhere-USA. The regional anchor is part of what owners and partners are buying."
+      }
+    ],
+    "cleverVsClear": {
+      "clever": "Almost never. The brand earns its trust through plainness. The single permitted clever move is a tight three-clause cadence on a section title (e.g. 'Management. Development. Construction.') — at most once per page.",
+      "clear": "Default register. Complete sentences with named subjects, named verbs, and named places. If a sentence does not contain at least one proper noun, rewrite it."
+    }
+  },
+
+  "contentPillars": [
+    {
+      "name": "About Us",
+      "description": "Who CMC is — Raleigh-headquartered, principal-led, regionally focused. History, principals, philanthropy, and 'striving for excellence' rationale all live here. The reader leaves understanding the leadership and the civic posture."
+    },
+    {
+      "name": "What We Do",
+      "description": "The operating disciplines — Management, Development, Construction. Each gets its own page describing the engagement model, scope of services, and representative work. The reader leaves understanding which discipline they need to engage."
+    },
+    {
+      "name": "Portfolio",
+      "description": "The owned, managed, and developed property roster — by flag, by market, by category. Each entry names the property, the brand affiliation, the city, and the category. The reader leaves with a map of the firm's footprint."
+    },
+    {
+      "name": "Careers",
+      "description": "Hourly and salaried opportunities across managed properties, plus corporate roles in Cary HQ. The page is operational, not aspirational — current openings, links to apply, plain descriptions."
+    }
+  ],
+
+  "personas": [
+    {
+      "name": "The Hotel Owner",
+      "description": "Owns the real estate and the franchise license; is evaluating a third-party management or repositioning relationship. Reads the site looking for evidence of operational discipline and financial transparency.",
+      "values": ["Trust", "Predictability", "Clear reporting", "Reputational protection"],
+      "motto": "Show me the numbers and the names — and tell me what you'll do when something goes wrong.",
+      "stats": [
+        { "value": "10–250", "description": "key range CMC manages or develops within" },
+        { "value": "Marriott / Hilton / IHG / Westin", "description": "flag families the audience expects to see represented" }
+      ]
+    },
+    {
+      "name": "The Franchise Partner",
+      "description": "Brand-side franchise representative or development director, evaluating CMC as a multi-property operator within their flag. Looks for operational standards, repeat performance, and growth pipeline.",
+      "values": ["Standards adherence", "Pipeline visibility", "Local market knowledge"],
+      "motto": "I'm placing one of my flags in your hands — show me you've earned that before.",
+      "stats": [
+        { "value": "30+ years", "description": "regional operating tenure expected of a serious partner" }
+      ]
+    },
+    {
+      "name": "The Capital Partner",
+      "description": "LP investor or lender evaluating a deal CMC sponsors. Reads the principals page first, then portfolio, then philanthropy. Wants to see the same names show up in multiple disciplines (development → management → repositioning) as evidence of full-cycle capability.",
+      "values": ["Full-cycle competence", "Skin-in-the-game", "Civic standing"],
+      "motto": "Track record beats narrative. Show me deals you sponsored, owned, ran, and exited.",
+      "stats": []
+    }
+  ],
+
+  "spacing": {
+    "scale": [
+      { "name": "XS", "value": "8px" },
+      { "name": "S", "value": "16px" },
+      { "name": "M", "value": "32px" },
+      { "name": "L", "value": "64px" },
+      { "name": "XL", "value": "96px" },
+      { "name": "XXL", "value": "160px" }
+    ],
+    "borderRadius": [
+      { "name": "Sharp (default)", "value": "0px" }
+    ]
+  }
+}

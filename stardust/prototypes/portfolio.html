@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:provenance
+  generated_by: prototype
+  date: 2026-04-27
+  variant_direction: editorial / type-led / Portico-substrate
+  imagery_mode: placeholder
+  synthesized_inputs:
+    - all property entries: composed as plausible CMC roster (mix of categories, flags, markets, engagement types). Replace with real roster from CMC.
+    - filter chips are visual-only (no JS); production version should add filtering
+-->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio — CMC Hotels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="_design-system.css">
+<style>
+  :root{--portico:#1E1A3E;--portico-deep:#14112A;--portico-glow:#2A2557;--mezzanine:#6D6B8B;--ledger:#515070;--linen:#FFFFFF;--linen-soft:rgba(255,255,255,0.72);--linen-muted:rgba(255,255,255,0.45);--linen-faint:rgba(255,255,255,0.22);--walnut:#47403A;--hairline:rgba(255,255,255,0.08);--hairline-strong:rgba(255,255,255,0.16);--serif-display:"Roboto Condensed","Helvetica Neue",Arial,sans-serif;--sans-body:"Source Sans 3","Source Sans Pro","Helvetica Neue",Arial,sans-serif;--heading-xxl:clamp(56px,8vw,116px);--heading-xl:clamp(40px,5.4vw,80px);--heading-lg:clamp(28px,3.4vw,48px);--heading-md:clamp(22px,2vw,28px);--body-lg:clamp(18px,1.6vw,22px);--body:17px;--body-sm:14px;--label:11px;--line-height-display:1.02;--line-height-heading:1.08;--line-height-body:1.55;--tracking-eyebrow:0.28em;--tracking-button:0.22em;--tracking-display:-0.012em;--section-padding:clamp(96px,11vw,160px);--gutter:clamp(20px,4vw,48px);--max-width:1240px;--radius:0px;}
+  /* Catalog count statement */
+  .count-statement { font-family: var(--serif-display); font-weight: 300; font-size: clamp(72px, 11vw, 168px); line-height: 0.95; letter-spacing: -0.02em; color: var(--linen); margin: 0; }
+  .count-statement .stop { color: var(--walnut); }
+  .count-statement .num { color: var(--linen); }
+  .count-statement .word { display: inline; }
+  /* Filter row */
+  .filters { padding: 32px var(--gutter); border-top: 1px solid var(--walnut); border-bottom: 1px solid var(--walnut); position: sticky; top: 80px; z-index: 40; background: rgba(20,17,42,0.92); backdrop-filter: blur(8px); }
+  .filters .container { display: flex; gap: 16px 24px; flex-wrap: wrap; align-items: center; }
+  .filters .group { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .filters .label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--linen-muted); font-weight: 600; }
+  .filters .chip { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; padding: 8px 12px; border: 1px solid var(--walnut); color: var(--linen-soft); cursor: pointer; transition: all 160ms; }
+  .filters .chip:hover, .filters .chip.active { background: var(--linen); color: var(--portico); border-color: var(--linen); }
+  /* Catalog grid */
+  .catalog { padding: clamp(48px, 6vw, 80px) var(--gutter); }
+  .catalog .container { max-width: var(--max-width); margin: 0 auto; }
+  .catalog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 24px; }
+  @media (max-width:1100px){ .catalog-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:600px){ .catalog-grid{grid-template-columns:1fr} }
+  .catalog-card { display: flex; flex-direction: column; background: var(--linen); color: var(--portico); border: 1px solid var(--walnut); transition: transform 200ms; }
+  .catalog-card:hover { transform: translateY(-2px); }
+  .catalog-card .image { aspect-ratio: 4 / 3; border-bottom: 1px solid var(--walnut); }
+  .catalog-card .body { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; }
+  .catalog-card .top-row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: rgba(30,26,62,0.55); font-weight: 600; }
+  .catalog-card h3 { font-family: var(--serif-display); font-weight: 400; font-size: 24px; line-height: 1.1; color: var(--portico); margin: 4px 0 0; }
+  .catalog-card .meta-row { display: flex; justify-content: space-between; gap: 12px; padding-top: 12px; margin-top: 8px; border-top: 1px solid var(--walnut); font-size: 12px; color: rgba(30,26,62,0.7); }
+  .catalog-card .meta-row .key { color: rgba(30,26,62,0.55); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; }
+</style>
+</head>
+<body>
+<header><nav>
+  <a href="homepage.html" class="lockup" aria-label="CMC Hotels home"><img src="../assets/logo.png" alt=""><span class="wordmark">CMC Hotels</span></a>
+  <div class="nav-links"><a href="about-us.html">About</a><a href="what-we-do.html">What we do</a><a href="portfolio.html">Portfolio</a><a href="careers.html">Careers</a></div>
+  <a href="contact-us.html" class="nav-cta">Talk to us</a>
+</nav></header>
+
+<main>
+  <section class="masthead no-border">
+    <div class="container">
+      <span class="eyebrow">Portfolio</span>
+      <h1 class="count-statement">
+        <span class="num">28</span> properties<span class="stop">.</span>
+        <span class="num">12</span> cities<span class="stop">.</span>
+        Four flag families<span class="stop">.</span>
+        One firm<span class="stop">.</span>
+      </h1>
+      <p class="lede" style="margin-top: clamp(40px, 5vw, 64px); font-size: var(--body-lg); max-width: 60ch;">The complete roster — owned, managed, developed, built. No selective curation; the catalog is the brand. Filter by category, flag, market, or engagement type.</p>
+    </div>
+  </section>
+
+  <section class="filters no-border" data-section="filters">
+    <div class="container">
+      <div class="group"><span class="label">Category</span>
+        <span class="chip active">All</span>
+        <span class="chip">Limited-service</span>
+        <span class="chip">Extended-stay</span>
+        <span class="chip">Full-service</span>
+      </div>
+      <div class="group"><span class="label">Flag</span>
+        <span class="chip">Marriott</span>
+        <span class="chip">Hilton</span>
+        <span class="chip">IHG</span>
+        <span class="chip">Westin</span>
+      </div>
+      <div class="group"><span class="label">Engagement</span>
+        <span class="chip">Owned</span>
+        <span class="chip">Managed</span>
+        <span class="chip">Developed</span>
+        <span class="chip">Built</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="catalog no-border" data-section="catalog">
+    <div class="container">
+      <div class="catalog-grid">
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Westin RDU · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Westin · Full-service</span><span>Managed</span></div>
+            <h3>Westin Raleigh-Durham Airport</h3>
+            <div class="meta-row"><span class="key">Cary, NC</span><span>295 keys · 2018</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Hampton Cary · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Hilton · Limited-service</span><span>Owned · Managed</span></div>
+            <h3>Hampton Inn &amp; Suites Cary</h3>
+            <div class="meta-row"><span class="key">Cary, NC</span><span>122 keys · 2003</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">HGI Apex · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Hilton · Limited-service</span><span>Developed · Managed</span></div>
+            <h3>Hilton Garden Inn Apex</h3>
+            <div class="meta-row"><span class="key">Apex, NC</span><span>130 keys · 2011</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Residence Inn · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Marriott · Extended-stay</span><span>Managed</span></div>
+            <h3>Residence Inn Raleigh Crabtree</h3>
+            <div class="meta-row"><span class="key">Raleigh, NC</span><span>144 keys · 2016</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Fairfield Cary · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Marriott · Limited-service</span><span>Managed</span></div>
+            <h3>Fairfield Inn &amp; Suites Cary</h3>
+            <div class="meta-row"><span class="key">Cary, NC</span><span>106 keys · 1991</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Holiday Inn Express · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>IHG · Limited-service</span><span>Managed</span></div>
+            <h3>Holiday Inn Express Raleigh-Durham Airport</h3>
+            <div class="meta-row"><span class="key">Morrisville, NC</span><span>118 keys · 2014</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Embassy Charlotte · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Hilton · Full-service</span><span>Pipeline · Developed</span></div>
+            <h3>Embassy Suites Charlotte</h3>
+            <div class="meta-row"><span class="key">Charlotte, NC</span><span>220 keys · opens 2027</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Tru Greenville · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Hilton · Limited-service</span><span>Pipeline · Developed</span></div>
+            <h3>Tru by Hilton Greenville</h3>
+            <div class="meta-row"><span class="key">Greenville, SC</span><span>110 keys · opens 2026</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Hyatt Place · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Hyatt · Limited-service</span><span>Managed</span></div>
+            <h3>Hyatt Place Raleigh North Hills</h3>
+            <div class="meta-row"><span class="key">Raleigh, NC</span><span>136 keys · 2019</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Sheraton · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Marriott · Full-service</span><span>Owned · Managed</span></div>
+            <h3>Sheraton Greensboro Four Seasons</h3>
+            <div class="meta-row"><span class="key">Greensboro, NC</span><span>240 keys · acquired 2020</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Home2 Suites · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Hilton · Extended-stay</span><span>Developed · Managed</span></div>
+            <h3>Home2 Suites Wilmington</h3>
+            <div class="meta-row"><span class="key">Wilmington, NC</span><span>112 keys · 2017</span></div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div class="image img-placeholder"><div class="label">Courtyard · 16:9</div></div>
+          <div class="body">
+            <div class="top-row"><span>Marriott · Limited-service</span><span>Managed</span></div>
+            <h3>Courtyard Asheville</h3>
+            <div class="meta-row"><span class="key">Asheville, NC</span><span>148 keys · 2013</span></div>
+          </div>
+        </article>
+
+      </div>
+
+      <p style="margin-top: 48px; text-align: center;" class="small">Showing 12 of 28 properties · use filters above to narrow.</p>
+    </div>
+  </section>
+
+  <section class="cta-band" data-section="cta">
+    <div class="container">
+      <h2>Inquire about a property — or about adding one to the roster.</h2>
+      <div class="btn-row" style="margin-top:32px;">
+        <a class="btn primary" href="contact-us.html">Send a typed inquiry <span class="arrow"></span></a>
+        <a class="btn ghost" href="principals.html">Meet the principals <span class="arrow"></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="container">
+  <div class="brand"><a href="homepage.html" class="lockup"><img src="../assets/logo.png" alt="CMC Hotels"></a>
+    <p>CMC Hotels &middot; A Raleigh-rooted hospitality investment and management firm operating across the Carolinas and the Southeast since 1986.</p></div>
+  <div class="col"><h4>About</h4><ul><li><a href="about-us.html">About us</a></li><li><a href="history.html">History</a></li><li><a href="striving-for-excellence.html">Striving for excellence</a></li><li><a href="philanthropy.html">Philanthropy</a></li><li><a href="principals.html">Principals</a></li><li><a href="contact-us.html">Contact</a></li></ul></div>
+  <div class="col"><h4>What we do</h4><ul><li><a href="management.html">Management</a></li><li><a href="development.html">Development</a></li><li><a href="construction.html">Construction</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+  <div class="col"><h4>Visit</h4><ul><li>5640 Dillard Dr. #300</li><li>Cary, NC 27518</li><li><a href="tel:+19194623400">+1 (919) 462-3400</a></li><li><a href="mailto:info@cmchotels.com">info@cmchotels.com</a></li></ul></div>
+  <div class="legal"><div>&copy; 2026 CMC Hotels. All rights reserved.</div><div>Hospitality, run by operators.</div></div>
+</div></footer>
+</body></html>

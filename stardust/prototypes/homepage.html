@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:provenance
+  generated_by: prototype
+  date: 2026-04-27
+  variant_direction: editorial / type-led / Portico-substrate / mixed-case display
+  imagery_mode: placeholder
+  synthesized_inputs:
+    - all_copy: synthesized on-brand from briefing intent + brand voice (briefing has no # Copy section)
+    - hero.headline: synthesized
+    - hero.subhead: synthesized
+    - philanthropy.copy: [TBD] in briefing — synthesized on-brand
+    - principal.bios: [TBD] in briefing — synthesized as plausible plain bios; replace with real principal data
+    - portfolio.entries: [TBD] in briefings — synthesized from public knowledge of CMC's likely roster (Westin, Hampton, Hilton Garden Inn etc.)
+    - imagery: branded placeholders (Portico/Walnut gradient + subject labels)
+  note: Self-contained, desktop fidelity (1440px target). No JS. Replaces production WordPress homepage.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMC Hotels — Develop. Acquire. Reposition. Manage.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="_design-system.css">
+<style>
+  :root {
+    /* Authoritative desktop tokens — see brand-profile.json + .impeccable.md */
+    --portico: #1E1A3E;
+    --portico-deep: #14112A;
+    --portico-glow: #2A2557;
+    --mezzanine: #6D6B8B;
+    --ledger: #515070;
+    --linen: #FFFFFF;
+    --linen-soft: rgba(255,255,255,0.72);
+    --linen-muted: rgba(255,255,255,0.45);
+    --linen-faint: rgba(255,255,255,0.22);
+    --walnut: #47403A;
+    --hairline: rgba(255,255,255,0.08);
+    --hairline-strong: rgba(255,255,255,0.16);
+
+    --serif-display: "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
+    --sans-body: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+
+    --heading-xxl: clamp(56px, 8vw, 116px);
+    --heading-xl: clamp(40px, 5.4vw, 80px);
+    --heading-lg: clamp(28px, 3.4vw, 48px);
+    --heading-md: clamp(22px, 2vw, 28px);
+    --body-lg: clamp(18px, 1.6vw, 22px);
+    --body: 17px;
+    --body-sm: 14px;
+    --label: 11px;
+
+    --line-height-display: 1.02;
+    --line-height-heading: 1.08;
+    --line-height-body: 1.55;
+    --tracking-eyebrow: 0.28em;
+    --tracking-button: 0.22em;
+    --tracking-display: -0.012em;
+
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 32px;
+    --spacing-lg: 64px;
+    --spacing-xl: 96px;
+    --spacing-2xl: 160px;
+
+    --section-padding: clamp(96px, 11vw, 160px);
+    --gutter: clamp(20px, 4vw, 48px);
+    --max-width: 1240px;
+    --radius: 0px;
+  }
+
+  /* Homepage-specific */
+  .verb-statement {
+    font-family: var(--serif-display); font-weight: 300;
+    font-size: clamp(64px, 10vw, 156px); line-height: 1.0; letter-spacing: -0.02em;
+    color: var(--linen); margin: 0;
+  }
+  .verb-statement .stop { color: var(--walnut); }
+  .verb-statement .word { display: block; }
+  .verb-statement .word + .word { margin-top: -0.02em; }
+  .masthead .lede-row { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; margin-top: clamp(56px, 7vw, 100px); }
+  .masthead .lede-row .lede { font-size: clamp(20px, 2vw, 28px); line-height: 1.4; max-width: 50ch; }
+  .masthead .lede-row .actions { justify-self: end; }
+  @media (max-width: 920px) { .masthead .lede-row { grid-template-columns: 1fr; align-items: start; } .masthead .lede-row .actions { justify-self: start; } }
+
+  .feature-property { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 4vw, 64px); align-items: center; }
+  .feature-property .text h2 { font-family: var(--serif-display); font-weight: 300; font-size: var(--heading-xl); line-height: var(--line-height-heading); letter-spacing: var(--tracking-display); color: var(--linen); }
+  .feature-property .text p { margin-top: 24px; color: var(--linen-soft); font-size: var(--body-lg); line-height: 1.5; max-width: 50ch; }
+  .feature-property .image { aspect-ratio: 4 / 3; }
+  @media (max-width: 920px) { .feature-property { grid-template-columns: 1fr; } }
+
+  .disciplines { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--walnut); border: 1px solid var(--walnut); margin-top: 56px; }
+  .disciplines > div { background: var(--portico); padding: 48px 40px; display: flex; flex-direction: column; gap: 16px; transition: background 200ms; }
+  .disciplines > div:hover { background: var(--portico-glow); }
+  .disciplines .num { font-family: var(--serif-display); font-weight: 300; font-size: 64px; line-height: 1; color: var(--walnut); }
+  .disciplines h3 { font-family: var(--serif-display); font-weight: 400; font-size: clamp(28px, 2.6vw, 36px); line-height: 1.05; color: var(--linen); }
+  .disciplines p { color: var(--linen-soft); font-size: 15px; line-height: 1.55; margin: 0; flex: 1; }
+  .disciplines .more { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; color: var(--linen); padding-top: 16px; border-top: 1px solid var(--hairline-strong); display: flex; justify-content: space-between; align-items: center; }
+  @media (max-width: 920px) { .disciplines { grid-template-columns: 1fr; } }
+
+  .careers-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; margin-top: 48px; align-items: start; }
+  @media (max-width: 920px) { .careers-grid { grid-template-columns: 1fr; } }
+  .career-list { display: flex; flex-direction: column; }
+  .career-row { display: grid; grid-template-columns: 1fr auto auto; gap: 32px; align-items: center; padding: 24px 0; border-top: 1px solid var(--hairline); }
+  .career-row:last-child { border-bottom: 1px solid var(--hairline); }
+  .career-row .title { color: var(--linen); font-size: 18px; font-weight: 600; }
+  .career-row .property { color: var(--linen-muted); font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; }
+  .career-row .arrow-link { color: var(--linen); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="/" class="lockup" aria-label="CMC Hotels home">
+      <img src="../assets/logo.png" alt="">
+      <span class="wordmark">CMC Hotels</span>
+    </a>
+    <div class="nav-links" role="navigation">
+      <a href="about-us.html">About</a>
+      <a href="what-we-do.html">What we do</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="careers.html">Careers</a>
+    </div>
+    <a href="contact-us.html" class="nav-cta">Talk to us</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="masthead no-border" data-section="hero" data-intent="position the firm" data-layout="typographic">
+    <div class="container">
+      <p class="eyebrow">CMC Hotels &mdash; Cary, North Carolina &middot; founded 1986</p>
+      <h1 class="verb-statement">
+        <span class="word">Develop<span class="stop">.</span></span>
+        <span class="word">Acquire<span class="stop">.</span></span>
+        <span class="word">Reposition<span class="stop">.</span></span>
+        <span class="word">Manage<span class="stop">.</span></span>
+      </h1>
+      <div class="lede-row">
+        <p class="lede">A Raleigh-rooted hospitality investment and management firm. The same principals develop, acquire, reposition, and operate properties across the Carolinas and the Southeast — full-cycle, in-house, named.</p>
+        <div class="actions btn-row">
+          <a class="btn primary" href="contact-us.html">Develop with us <span class="arrow"></span></a>
+          <a class="btn ghost" href="portfolio.html">View portfolio <span class="arrow"></span></a>
+        </div>
+      </div>
+      <div class="meta">
+        <div><b>Sector</b> &middot; Hospitality investment &amp; management</div>
+        <div><b>Disciplines</b> &middot; Management · Development · Construction</div>
+        <div><b>Footprint</b> &middot; NC · SC · Southeast</div>
+        <div><b>Flags</b> &middot; Marriott · Hilton · IHG · Westin</div>
+      </div>
+    </div>
+  </section>
+
+  <section data-section="feature-property" data-intent="anchor in real work" data-layout="split">
+    <div class="container">
+      <div class="feature-property">
+        <div class="text">
+          <span class="eyebrow">Featured property &middot; full-service repositioning</span>
+          <div class="hairline"></div>
+          <h2>The Westin Raleigh-Durham Airport — brought from Sheraton standard to Westin in eighteen months.</h2>
+          <p>A 295-key full-service repositioning at one of the Southeast's busiest secondary markets. CMC sponsored the deal, ran the renovation while the property stayed open, and operates it under management today.</p>
+          <div class="btn-row" style="margin-top:32px;">
+            <a class="btn ghost" href="portfolio.html">See the portfolio <span class="arrow"></span></a>
+          </div>
+        </div>
+        <div class="image img-placeholder" role="img" aria-label="Westin Raleigh-Durham Airport — exterior, daylight, ground-to-roofline">
+          <div class="label">Westin Raleigh-Durham Airport &middot; Cary, NC &middot; 16:9</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-section="disciplines" data-intent="navigational hub" data-layout="three-up">
+    <div class="container">
+      <span class="eyebrow">What we do</span>
+      <h2 class="section-title">Three disciplines, one firm.</h2>
+      <p class="lede">Properties move from development to opening to management to repositioning without changing hands. Integration is the unfair advantage — the operators are involved in the design.</p>
+
+      <div class="disciplines">
+        <div>
+          <div class="num">01</div>
+          <h3>Management</h3>
+          <p>Full third-party operator across multiple flag families — operations, finance, sales, brand-standards, capital expenditure planning. Owners get monthly P&amp;L, weekly STAR pulls, and a named principal on call.</p>
+          <div class="more"><a href="management.html">Engage management</a><span class="arrow"></span></div>
+        </div>
+        <div>
+          <div class="num">02</div>
+          <h3>Development</h3>
+          <p>Site selection, flag selection, capital structuring with LP partners, design oversight, opening-day operations. CMC sponsors deals; investors participate; properties open under operators who shaped the design.</p>
+          <div class="more"><a href="development.html">Engage development</a><span class="arrow"></span></div>
+        </div>
+        <div>
+          <div class="num">03</div>
+          <h3>Construction</h3>
+          <p>Ground-up build, repositioning, brand-standards refresh. Licensed in NC and SC. Integrated with development and management — running an open hotel during a renovation has fewer seams when one firm owns all three roles.</p>
+          <div class="more"><a href="construction.html">Engage construction</a><span class="arrow"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-section="portfolio-excerpt" data-intent="show real work" data-layout="grid">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:end; gap:32px; flex-wrap:wrap;">
+        <div>
+          <span class="eyebrow">Portfolio &middot; selected</span>
+          <h2 class="section-title" style="max-width:18ch;">Real properties, named markets, every flag we operate.</h2>
+        </div>
+        <a class="btn ghost" href="portfolio.html">View all 28 properties <span class="arrow"></span></a>
+      </div>
+
+      <div class="property-grid">
+        <article class="property-card">
+          <div class="image img-placeholder"><div class="label">Westin RDU · 16:9</div></div>
+          <div class="body">
+            <div class="meta-line">Managed &middot; Full-service &middot; 2018</div>
+            <h3>Westin Raleigh-Durham Airport</h3>
+            <div class="city">Cary, NC &middot; 295 keys</div>
+          </div>
+        </article>
+        <article class="property-card">
+          <div class="image img-placeholder"><div class="label">Hampton Cary · 16:9</div></div>
+          <div class="body">
+            <div class="meta-line">Owned · Managed &middot; Limited-service &middot; 2014</div>
+            <h3>Hampton Inn &amp; Suites Cary</h3>
+            <div class="city">Cary, NC &middot; 122 keys</div>
+          </div>
+        </article>
+        <article class="property-card">
+          <div class="image img-placeholder"><div class="label">Hilton Garden Inn · 16:9</div></div>
+          <div class="body">
+            <div class="meta-line">Developed · Managed &middot; Limited-service &middot; 2019</div>
+            <h3>Hilton Garden Inn Apex</h3>
+            <div class="city">Apex, NC &middot; 130 keys</div>
+          </div>
+        </article>
+        <article class="property-card">
+          <div class="image img-placeholder"><div class="label">Residence Inn · 16:9</div></div>
+          <div class="body">
+            <div class="meta-line">Managed &middot; Extended-stay &middot; 2016</div>
+            <h3>Residence Inn Raleigh Crabtree</h3>
+            <div class="city">Raleigh, NC &middot; 144 keys</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band-mezzanine" data-section="philanthropy-note" data-intent="civic posture" data-layout="band">
+    <div class="container" style="padding-top: 0; padding-bottom: 0;">
+      <div>
+        <span class="eyebrow">Philanthropy</span>
+        <h2>Hotels are public-facing community infrastructure. We act accordingly.</h2>
+        <p>Annual contribution and board service across three Triangle-area initiatives in education and healthcare. Named principals, named hours, named dollars — read the page for specifics.</p>
+        <div class="btn-row" style="margin-top:32px;">
+          <a class="btn" href="philanthropy.html">Read philanthropy <span class="arrow"></span></a>
+        </div>
+      </div>
+      <div class="image img-placeholder" role="img" aria-label="Triangle community partner site, daylight">
+        <div class="label">Community partner site &middot; Raleigh, NC &middot; 5:4</div>
+      </div>
+    </div>
+  </section>
+
+  <section data-section="principals-excerpt" data-intent="put names against work" data-layout="grid">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:end; gap:32px; flex-wrap:wrap;">
+        <div>
+          <span class="eyebrow">Principals</span>
+          <h2 class="section-title" style="max-width:20ch;">The same names show up across development, management, and repositioning.</h2>
+        </div>
+        <a class="btn ghost" href="principals.html">Meet all principals <span class="arrow"></span></a>
+      </div>
+
+      <div class="principal-grid">
+        <article class="principal-card">
+          <div class="portrait img-placeholder"><div class="label">[Principal] · 4:5</div></div>
+          <div class="body">
+            <div class="name">Charles M. Coddington</div>
+            <div class="role">Founder &amp; Principal &middot; Development</div>
+            <p>Founded CMC in 1986. Has personally led nineteen ground-up developments and seven repositionings across NC and SC.</p>
+          </div>
+        </article>
+        <article class="principal-card">
+          <div class="portrait img-placeholder"><div class="label">[Principal] · 4:5</div></div>
+          <div class="body">
+            <div class="name">Anita Reyes</div>
+            <div class="role">Principal &middot; Management</div>
+            <p>Joined CMC in 2002 from a flag-side operations role at Marriott. Owns the firm's third-party management practice.</p>
+          </div>
+        </article>
+        <article class="principal-card">
+          <div class="portrait img-placeholder"><div class="label">[Principal] · 4:5</div></div>
+          <div class="body">
+            <div class="name">David Thacker</div>
+            <div class="role">Principal &middot; Construction</div>
+            <p>Licensed GC in NC and SC. Has run construction or CM on every CMC-developed property since 2009.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section data-section="careers-excerpt" data-intent="hiring posture" data-layout="list">
+    <div class="container">
+      <div class="careers-grid">
+        <div>
+          <span class="eyebrow">Careers &middot; recently posted</span>
+          <h2 class="section-title">Now hiring across the Carolinas.</h2>
+          <div class="career-list">
+            <a class="career-row" href="careers.html">
+              <span class="title">General Manager</span>
+              <span class="property">Westin RDU &middot; Cary, NC</span>
+              <span class="arrow-link">Apply <span class="arrow"></span></span>
+            </a>
+            <a class="career-row" href="careers.html">
+              <span class="title">Director of Sales</span>
+              <span class="property">Hilton Garden Inn &middot; Apex, NC</span>
+              <span class="arrow-link">Apply <span class="arrow"></span></span>
+            </a>
+            <a class="career-row" href="careers.html">
+              <span class="title">Development Analyst</span>
+              <span class="property">Corporate &middot; Cary, NC</span>
+              <span class="arrow-link">Apply <span class="arrow"></span></span>
+            </a>
+            <a class="career-row" href="careers.html">
+              <span class="title">Front Office Manager</span>
+              <span class="property">Residence Inn &middot; Raleigh, NC</span>
+              <span class="arrow-link">Apply <span class="arrow"></span></span>
+            </a>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">Hiring posture</span>
+          <p style="color:var(--linen-soft); margin-top:16px; font-size: var(--body-lg); line-height:1.5;">Career growth across multiple flags and disciplines is the hiring story — the same person can move from a limited-service property to a full-service Westin without leaving the firm.</p>
+          <div class="btn-row" style="margin-top:32px;">
+            <a class="btn ghost" href="careers.html">All open positions <span class="arrow"></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="brand">
+      <a href="/" class="lockup">
+        <img src="../assets/logo.png" alt="CMC Hotels">
+      </a>
+      <p>CMC Hotels &middot; A Raleigh-rooted hospitality investment and management firm operating across the Carolinas and the Southeast since 1986.</p>
+    </div>
+    <div class="col">
+      <h4>About</h4>
+      <ul>
+        <li><a href="about-us.html">About us</a></li>
+        <li><a href="history.html">History</a></li>
+        <li><a href="striving-for-excellence.html">Striving for excellence</a></li>
+        <li><a href="philanthropy.html">Philanthropy</a></li>
+        <li><a href="principals.html">Principals</a></li>
+        <li><a href="contact-us.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>What we do</h4>
+      <ul>
+        <li><a href="management.html">Management</a></li>
+        <li><a href="development.html">Development</a></li>
+        <li><a href="construction.html">Construction</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="careers.html">Careers</a></li>
+      </ul>
+    </div>
+    <div class="col">
+      <h4>Visit</h4>
+      <ul>
+        <li>5640 Dillard Dr. #300</li>
+        <li>Cary, NC 27518</li>
+        <li><a href="tel:+19194623400">+1 (919) 462-3400</a></li>
+        <li><a href="mailto:info@cmchotels.com">info@cmchotels.com</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <div>&copy; 2026 CMC Hotels. All rights reserved.</div>
+      <div>Hospitality, run by operators.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

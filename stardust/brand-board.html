@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:provenance
+  generated_by: brand
+  date: 2026-04-27
+  source: https://cmchotels.com/
+  extraction_method: Playwright (Chromium, 1440x900 @ 2x DPR, networkidle + 1.5s settle); pixel sampling via PIL
+  synthesized_inputs:
+    - color.use fields reflect redesign intent informed by .impeccable.md no-white-pages rule (descriptive: site currently uses Linen as primary surface)
+    - voice examples partially composed — only first two examples are verbatim from production homepage
+    - personas, contentPillars, photography, motifs — synthesized from extracted positioning + nav structure
+    - logo guidelines — none published on source; inferred from common hospitality conventions
+  note: Production site is dated WordPress (5.6.17, yootheme); profile captures honest baseline + designer rule for the redesign.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMC Hotels — Brand Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --portico: #1E1A3E;
+    --portico-deeper: #14112A;
+    --mezzanine: #6D6B8B;
+    --ledger: #515070;
+    --linen: #FFFFFF;
+    --linen-soft: rgba(255,255,255,0.7);
+    --linen-muted: rgba(255,255,255,0.45);
+    --walnut: #47403A;
+    --walnut-warm: #C9B894; /* aspirational lighter walnut, derived */
+    --hairline: rgba(255,255,255,0.08);
+    --hairline-strong: rgba(255,255,255,0.14);
+    --serif-display: "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
+    --sans-body: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+    --max: 1240px;
+    --gutter: clamp(20px, 4vw, 48px);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--portico);
+    color: var(--linen-soft);
+    font-family: var(--sans-body);
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:hover { color: var(--linen); }
+  /* Sticky nav */
+  .topnav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(20,17,42,0.92);
+    backdrop-filter: saturate(140%) blur(8px);
+    border-bottom: 1px solid var(--walnut);
+  }
+  .topnav-inner {
+    max-width: var(--max); margin: 0 auto;
+    padding: 18px var(--gutter);
+    display: flex; align-items: center; gap: 32px; flex-wrap: wrap;
+  }
+  .topnav .mark { display: flex; align-items: center; gap: 12px; }
+  .topnav .mark img { width: 56px; height: auto; display: block; }
+  .topnav .mark .name {
+    font-family: var(--serif-display); text-transform: uppercase;
+    letter-spacing: 0.18em; font-weight: 600; font-size: 13px; color: var(--linen);
+  }
+  .topnav nav { margin-left: auto; display: flex; gap: 28px; flex-wrap: wrap; }
+  .topnav nav a {
+    font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--linen-soft); font-weight: 600;
+  }
+  /* Section wrapper */
+  section {
+    padding: clamp(72px, 10vw, 140px) var(--gutter);
+    border-top: 1px solid var(--hairline);
+  }
+  .container { max-width: var(--max); margin: 0 auto; }
+  .eyebrow {
+    font-family: var(--sans-body); text-transform: uppercase;
+    letter-spacing: 0.28em; font-size: 11px; font-weight: 600;
+    color: var(--linen-muted); margin-bottom: 16px;
+  }
+  .display {
+    font-family: var(--serif-display); font-weight: 300;
+    font-size: clamp(40px, 6.4vw, 92px); line-height: 1.04;
+    letter-spacing: -0.005em; color: var(--linen); margin: 0 0 24px;
+  }
+  .lede {
+    font-size: clamp(18px, 1.6vw, 22px); line-height: 1.5;
+    color: var(--linen-soft); max-width: 60ch; margin: 0;
+  }
+  h2.section-title {
+    font-family: var(--serif-display); font-weight: 400;
+    font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05;
+    letter-spacing: -0.005em; color: var(--linen); margin: 0 0 12px;
+  }
+  h3 { font-family: var(--sans-body); font-weight: 600; color: var(--linen); margin: 0 0 8px; font-size: 20px; }
+  p { margin: 0 0 16px; }
+  .small { font-size: 13px; color: var(--linen-muted); }
+  .label { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--linen-muted); font-weight: 600; }
+
+  /* Masthead */
+  .masthead {
+    padding-top: clamp(120px, 16vw, 200px);
+    padding-bottom: clamp(96px, 12vw, 160px);
+    border-top: none;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(109,107,139,0.18), transparent 60%),
+      radial-gradient(900px 500px at -10% 110%, rgba(71,64,58,0.25), transparent 70%),
+      var(--portico);
+  }
+  .masthead .meta {
+    display: flex; gap: 32px; flex-wrap: wrap;
+    margin-top: clamp(48px, 6vw, 80px);
+    padding-top: 24px;
+    border-top: 1px solid var(--hairline-strong);
+    color: var(--linen-muted); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+  }
+  .meta b { color: var(--linen); font-weight: 600; letter-spacing: 0.16em; }
+
+  /* Logo plate */
+  .logo-plate {
+    margin-top: 56px; display: grid; grid-template-columns: minmax(240px, 320px) 1fr; gap: 48px; align-items: center;
+    border: 1px solid var(--hairline-strong); padding: 40px; background: rgba(0,0,0,0.18);
+  }
+  .logo-plate .mark-wrap { display: flex; justify-content: center; }
+  .logo-plate img { width: 100%; max-width: 220px; height: auto; }
+  .logo-plate ul { list-style: none; padding: 0; margin: 12px 0 0; }
+  .logo-plate li { padding: 6px 0; border-top: 1px solid var(--hairline); font-size: 14px; color: var(--linen-soft); }
+  .logo-plate li:first-child { border-top: none; }
+
+  /* Color palette */
+  .swatch-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .swatch {
+    border: 1px solid var(--hairline-strong); padding: 24px;
+    display: flex; flex-direction: column; gap: 12px; min-height: 280px;
+    background: rgba(0,0,0,0.18);
+  }
+  .swatch .chip { width: 100%; height: 96px; border: 1px solid var(--hairline-strong); }
+  .swatch .role { font-family: var(--serif-display); font-size: 22px; color: var(--linen); }
+  .swatch .hex { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--linen-muted); letter-spacing: 0.05em; }
+  .swatch .use { font-size: 13px; color: var(--linen-soft); line-height: 1.45; }
+  .swatch.linen .chip { box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05); }
+
+  /* Typography specimens */
+  .type-grid { display: grid; grid-template-columns: 1fr; gap: 32px; }
+  .type-spec { border-left: 2px solid var(--walnut); padding: 16px 24px; }
+  .type-spec .label { margin-bottom: 8px; }
+  .type-spec .meta { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--linen-muted); margin-top: 8px; letter-spacing: 0.06em; }
+  .specimen-display { font-family: var(--serif-display); font-weight: 400; font-size: clamp(40px, 5.5vw, 76px); line-height: 1.04; color: var(--linen); margin: 0; }
+  .specimen-subhead { font-family: var(--sans-body); font-weight: 600; font-size: clamp(22px, 2.4vw, 28px); color: var(--linen); margin: 0; line-height: 1.2; }
+  .specimen-eyebrow { font-family: var(--sans-body); font-weight: 600; font-size: 13px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--linen); margin: 0; }
+  .specimen-body { font-family: var(--sans-body); font-weight: 400; font-size: 17px; line-height: 1.55; color: var(--linen-soft); margin: 0; max-width: 60ch; }
+  .specimen-button { font-family: var(--sans-body); font-weight: 600; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--linen); }
+
+  /* Voice */
+  .voice-traits { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 24px; }
+  .voice-traits .tag { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; padding: 6px 12px; border: 1px solid var(--walnut); color: var(--linen); }
+  .voice-traits .anti { border-color: rgba(255,255,255,0.18); color: var(--linen-muted); text-decoration: line-through; text-decoration-color: rgba(255,255,255,0.28); }
+  .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+  .do-dont > div { padding: 24px; border: 1px solid var(--hairline-strong); background: rgba(0,0,0,0.16); }
+  .do-dont .yes { border-left: 3px solid var(--mezzanine); }
+  .do-dont .no  { border-left: 3px solid var(--walnut); }
+  .do-dont blockquote { margin: 0 0 12px; font-family: var(--serif-display); font-size: 22px; line-height: 1.25; color: var(--linen); font-weight: 300; }
+  .do-dont .why { font-size: 13px; color: var(--linen-muted); }
+  .voice-rules { margin-top: 24px; padding-left: 0; list-style: none; }
+  .voice-rules li { padding: 12px 0; border-top: 1px solid var(--hairline); font-size: 14px; color: var(--linen-soft); }
+  .voice-rules li:first-child { border-top: none; }
+
+  /* Tone */
+  .tone-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 24px; }
+  .tone-card { padding: 24px; border: 1px solid var(--hairline-strong); background: rgba(0,0,0,0.16); }
+  .tone-card .label { margin-bottom: 12px; }
+  .clever-clear { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+  .clever-clear > div { padding: 24px; border: 1px solid var(--hairline-strong); }
+  .clever-clear .clever { background: rgba(109,107,139,0.18); }
+  .clever-clear .clear  { background: rgba(0,0,0,0.18); }
+
+  /* Motifs */
+  .motif-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .motif { padding: 0; border: 1px solid var(--hairline-strong); overflow: hidden; }
+  .motif .demo { height: 200px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .motif .text { padding: 24px; }
+  .motif .text h3 { font-family: var(--serif-display); font-weight: 400; font-size: 22px; }
+  .motif-hero .demo {
+    background:
+      linear-gradient(180deg, rgba(20,17,42,0.0) 50%, rgba(20,17,42,0.85) 100%),
+      linear-gradient(135deg, #233158 0%, #2a3a6a 30%, #c0a47b 60%, #f1e8d6 100%);
+  }
+  .motif-hairline .demo {
+    background: var(--portico-deeper);
+  }
+  .motif-hairline .demo::before {
+    content: ""; position: absolute; left: 10%; right: 10%; top: 50%;
+    height: 1px; background: var(--walnut);
+    box-shadow: 0 -8px 0 -7px rgba(201,184,148,0.18);
+  }
+  .motif-mezzanine .demo {
+    background: linear-gradient(90deg, var(--mezzanine) 50%, var(--portico) 50%);
+  }
+
+  /* Components */
+  .button-row { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px;
+    padding: 16px 24px; font-family: var(--sans-body); font-weight: 600;
+    font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase;
+    border: 1px solid var(--linen); color: var(--linen); background: transparent; cursor: default;
+  }
+  .btn.primary { background: var(--linen); color: var(--portico); border-color: var(--linen); }
+  .btn.ghost { border-color: rgba(255,255,255,0.32); color: var(--linen-soft); }
+  .btn .arrow { width: 14px; height: 1px; background: currentColor; position: relative; display: inline-block; }
+  .btn .arrow::after { content: ""; position: absolute; right: 0; top: -4px; width: 8px; height: 8px; border-top: 1px solid currentColor; border-right: 1px solid currentColor; transform: rotate(45deg); }
+
+  /* Photography */
+  .photo-rules { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .photo-rules > div { padding: 24px; border: 1px solid var(--hairline-strong); background: rgba(0,0,0,0.16); }
+  .photo-rules ul { padding-left: 18px; margin: 0; }
+  .photo-rules li { padding: 4px 0; font-size: 14px; color: var(--linen-soft); }
+  .photo-rules .donts li { color: var(--linen-muted); }
+
+  /* Pillars */
+  .pillar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .pillar { padding: 24px; border: 1px solid var(--hairline-strong); background: rgba(0,0,0,0.16); }
+  .pillar h3 { font-family: var(--serif-display); font-weight: 400; font-size: 24px; margin-bottom: 8px; }
+
+  /* Personas */
+  .persona-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+  .persona { padding: 32px; border: 1px solid var(--hairline-strong); background: rgba(0,0,0,0.18); }
+  .persona h3 { font-family: var(--serif-display); font-weight: 400; font-size: 28px; }
+  .persona blockquote { margin: 24px 0 0; font-family: var(--serif-display); font-style: italic; font-weight: 300; font-size: 22px; line-height: 1.3; color: var(--linen); border-left: 2px solid var(--walnut); padding-left: 20px; }
+  .persona .values { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+  .persona .values span { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; padding: 4px 10px; border: 1px solid var(--hairline-strong); color: var(--linen-soft); }
+  .persona .stats { display: flex; gap: 32px; flex-wrap: wrap; margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--hairline); }
+  .persona .stats > div .v { font-family: var(--serif-display); font-size: 28px; color: var(--linen); }
+  .persona .stats > div .d { font-size: 12px; color: var(--linen-muted); }
+
+  /* Spacing */
+  .spacing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; align-items: end; }
+  .spacing { padding: 12px; border: 1px solid var(--hairline-strong); background: rgba(0,0,0,0.16); text-align: center; }
+  .spacing .bar { background: var(--mezzanine); margin: 0 auto 12px; }
+  .spacing .name { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--linen-muted); }
+  .spacing .v { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--linen); }
+
+  /* Utility */
+  .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  @media (max-width: 800px) {
+    .row-2, .do-dont, .photo-rules, .clever-clear { grid-template-columns: 1fr; }
+    .logo-plate { grid-template-columns: 1fr; }
+  }
+
+  /* Footer */
+  footer { padding: 48px var(--gutter); border-top: 1px solid var(--walnut); color: var(--linen-muted); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; }
+  footer .container { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+
+<header class="topnav">
+  <div class="topnav-inner">
+    <a href="#masthead" class="mark">
+      <img src="assets/logo.png" alt="CMC Hotels">
+      <span class="name">CMC Hotels — Brand Board</span>
+    </a>
+    <nav>
+      <a href="#palette">Palette</a>
+      <a href="#type">Type</a>
+      <a href="#voice">Voice</a>
+      <a href="#tone">Tone</a>
+      <a href="#motifs">Motifs</a>
+      <a href="#components">Components</a>
+      <a href="#photography">Photography</a>
+      <a href="#pillars">Pillars</a>
+      <a href="#personas">Personas</a>
+      <a href="#logo">Logo</a>
+      <a href="#spacing">Spacing</a>
+    </nav>
+  </div>
+</header>
+
+<section id="masthead" class="masthead">
+  <div class="container">
+    <div class="eyebrow">Brand profile · 2026-04-27 · extracted from cmchotels.com</div>
+    <h1 class="display">A Raleigh-rooted hospitality investment and management group, captured honestly — and pointed at a refresh.</h1>
+    <p class="lede">CMC develops, acquires, repositions, and manages upscale limited-service, extended-stay, and full-service hotels in the Carolinas and across the Southeast. The brand profile below is the honest baseline — what the production site communicates today — informed by the designer rule that Linen (white) is no longer a page substrate.</p>
+    <div class="meta">
+      <div><b>Sector</b> · Hospitality investment &amp; management</div>
+      <div><b>HQ</b> · Cary, NC</div>
+      <div><b>Source</b> · cmchotels.com (live)</div>
+      <div><b>Status</b> · Refresh in scope</div>
+    </div>
+  </div>
+</section>
+
+<section id="palette">
+  <div class="container">
+    <div class="eyebrow">01 · Palette</div>
+    <h2 class="section-title">Five colors. One real substrate.</h2>
+    <p class="lede">The brand's only memorable color in the production site is the deep purple in the top nav. The redesign promotes it from decoration to substrate. Linen is restricted to inset cards and photo mounts — never a page background.</p>
+    <div class="swatch-grid" style="margin-top:48px;">
+
+      <div class="swatch">
+        <div class="chip" style="background: var(--portico);"></div>
+        <div class="role">Portico</div>
+        <div class="hex">#1E1A3E</div>
+        <div class="use"><b>Primary substrate.</b> Default page ground. Reversed Linen type sits on top.</div>
+      </div>
+
+      <div class="swatch">
+        <div class="chip" style="background: var(--mezzanine);"></div>
+        <div class="role">Mezzanine</div>
+        <div class="hex">#6D6B8B</div>
+        <div class="use">Secondary page ground for sections that need to breathe without leaving the family.</div>
+      </div>
+
+      <div class="swatch">
+        <div class="chip" style="background: var(--ledger);"></div>
+        <div class="role">Ledger</div>
+        <div class="hex">#515070</div>
+        <div class="use">Body ink on Linen surfaces. Tinted neutral ground for short, dense pages.</div>
+      </div>
+
+      <div class="swatch linen">
+        <div class="chip" style="background: var(--linen); border-color: rgba(0,0,0,0.1);"></div>
+        <div class="role">Linen</div>
+        <div class="hex">#FFFFFF</div>
+        <div class="use"><b>Restricted.</b> Inset cards, photo mounts, property-detail leaves. Never the page body.</div>
+      </div>
+
+      <div class="swatch">
+        <div class="chip" style="background: var(--walnut);"></div>
+        <div class="role">Walnut</div>
+        <div class="hex">#47403A</div>
+        <div class="use">Subtle warm hairline. The thin line from the production site's nav, preserved as a restrained accent.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="type">
+  <div class="container">
+    <div class="eyebrow">02 · Typography</div>
+    <h2 class="section-title">Source Sans 3 carries the body. Roboto Condensed leads display — for now.</h2>
+    <p class="lede small">The production site uses both as straight Google Fonts. Display register is currently UPPERCASE / 3px tracked across all heading levels. The redesign should preserve the families and loosen the case discipline.</p>
+    <div class="type-grid" style="margin-top:48px;">
+
+      <div class="type-spec">
+        <div class="label">Display · H1 / H2</div>
+        <p class="specimen-display">Manage. Develop. Reposition.</p>
+        <div class="meta"><span>Roboto Condensed</span><span>Weight 300 / 400</span><span>Line height 1.04</span><span>Letter-spacing -0.005em</span></div>
+      </div>
+
+      <div class="type-spec">
+        <div class="label">Subhead · section title</div>
+        <p class="specimen-subhead">A 110-key Hampton through a full-service Westin.</p>
+        <div class="meta"><span>Source Sans 3</span><span>Weight 600</span></div>
+      </div>
+
+      <div class="type-spec">
+        <div class="label">Eyebrow · metadata</div>
+        <p class="specimen-eyebrow">Portfolio · Cary, NC · 2024</p>
+        <div class="meta"><span>Source Sans 3</span><span>Weight 600</span><span>Tracking 0.28em</span></div>
+      </div>
+
+      <div class="type-spec">
+        <div class="label">Body · default</div>
+        <p class="specimen-body">We are a Raleigh, NC-based company specializing in the development, acquisition, repositioning, and management of upscale limited-service, extended-stay, and full-service hotels. Our properties are leaders in the market — consistently exceeding operational and financial expectations.</p>
+        <div class="meta"><span>Source Sans 3</span><span>Weight 400</span><span>17px / 1.55</span><span>Opacity 0.7 on dark</span></div>
+      </div>
+
+      <div class="type-spec">
+        <div class="label">Button · primary</div>
+        <p class="specimen-button">Develop with us &nbsp;→</p>
+        <div class="meta"><span>Source Sans 3</span><span>Weight 600</span><span>Tracking 0.22em</span><span>Uppercase</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="voice">
+  <div class="container">
+    <div class="eyebrow">03 · Voice</div>
+    <h2 class="section-title">B2B hospitality, written for owners and partners — not for guests.</h2>
+    <p class="lede">Plain, restrained, regionally rooted. Names properties, names flags, names markets. Operational verbs over emotional adjectives.</p>
+
+    <div class="voice-traits">
+      <span class="tag">Restrained</span>
+      <span class="tag">Operational</span>
+      <span class="tag">Civic</span>
+      <span class="tag">Specific</span>
+      <span class="tag">Plain-spoken</span>
+      <span class="tag anti">Effusive</span>
+      <span class="tag anti">Lifestyle-marketing</span>
+      <span class="tag anti">Influencer-tonal</span>
+      <span class="tag anti">Aspirational-fluffy</span>
+      <span class="tag anti">Generic-luxury</span>
+    </div>
+
+    <div class="do-dont">
+      <div class="yes">
+        <div class="label" style="margin-bottom:12px;">Do</div>
+        <blockquote>"We develop, acquire, reposition, and manage upscale limited-service, extended-stay, and full-service hotels."</blockquote>
+        <div class="why">Names the four operational verbs and the three product categories — no adjectives carrying emotional weight. The brand's voice baseline.</div>
+      </div>
+      <div class="no">
+        <div class="label" style="margin-bottom:12px;">Don't</div>
+        <blockquote>"Welcome to CMC Hotels — where every stay is an unforgettable journey crafted with passion!"</blockquote>
+        <div class="why">Lifestyle-guest-facing register. CMC's audience is the owner and the partner, not the overnight traveller.</div>
+      </div>
+      <div class="yes">
+        <div class="label" style="margin-bottom:12px;">Do</div>
+        <blockquote>"Our properties are leaders in the market — consistently exceeding operational and financial expectations, as well as the guests' high standard of hospitality."</blockquote>
+        <div class="why">Operational + financial + guest experience as a triple, in that order. Owners read this and understand the priorities.</div>
+      </div>
+      <div class="no">
+        <div class="label" style="margin-bottom:12px;">Don't</div>
+        <blockquote>"Our beloved family of hotels is thoughtfully curated to delight guests at every touchpoint."</blockquote>
+        <div class="why">Marketing-adjective stack — beloved, thoughtfully, curated, delight. The opposite of the brand's plain operational voice.</div>
+      </div>
+    </div>
+
+    <ul class="voice-rules">
+      <li>Lead with verbs of action — develop, acquire, reposition, manage, operate, construct.</li>
+      <li>Name flags and properties specifically. The names do the credibility work.</li>
+      <li>Locate everything geographically — Raleigh, Cary, the Carolinas, the Southeast.</li>
+      <li>Quantify when possible — keys, square footage, year, market size.</li>
+      <li>Address the owner-and-partner reader, not the guest.</li>
+      <li>No exclamation points outside literal quotes.</li>
+      <li>Avoid the marketing-adjective stack: artisanal, crafted, premium, curated, beloved, cozy, warm, inviting, thoughtfully, delightfully, lovingly, uncompromising, bespoke.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="tone">
+  <div class="container">
+    <div class="eyebrow">04 · Tone</div>
+    <h2 class="section-title">One register. Calibrated for trust, not excitement.</h2>
+    <p class="lede">The voice does not modulate between marketing pages and corporate pages — both are written for the same owner-partner reader.</p>
+
+    <div class="tone-grid">
+      <div class="tone-card">
+        <div class="label">Goal · Establish credibility</div>
+        <p>Name a real property, a real flag, a real market, a real number on every page. Specifics over claims.</p>
+      </div>
+      <div class="tone-card">
+        <div class="label">Goal · Demonstrate range</div>
+        <p>Show the four verbs and the three categories consistently. The reader needs to understand the firm's full operating envelope.</p>
+      </div>
+      <div class="tone-card">
+        <div class="label">Goal · Locate geographically</div>
+        <p>Reaffirm Raleigh, Cary, the Southeast regularly. Without it the brand reads as anywhere-USA.</p>
+      </div>
+    </div>
+
+    <div class="clever-clear">
+      <div class="clever">
+        <div class="label">Clever · rare</div>
+        <p>Almost never. Allowed: a tight three-clause cadence on a section title — at most once per page. <em>"Manage. Develop. Reposition."</em></p>
+      </div>
+      <div class="clear">
+        <div class="label">Clear · default</div>
+        <p>Complete sentences with named subjects, named verbs, named places. If a sentence has no proper noun, rewrite it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="motifs">
+  <div class="container">
+    <div class="eyebrow">05 · Motifs</div>
+    <h2 class="section-title">Three quiet gestures.</h2>
+
+    <div class="motif-grid" style="margin-top:32px;">
+      <div class="motif motif-hero">
+        <div class="demo"></div>
+        <div class="text">
+          <h3>Full-bleed property hero</h3>
+          <p class="small">A single architectural shot, ground-to-roofline, no overlay UI. The building speaks for itself.</p>
+        </div>
+      </div>
+      <div class="motif motif-hairline">
+        <div class="demo"></div>
+        <div class="text">
+          <h3>Walnut hairline divider</h3>
+          <p class="small">A 1px warm-toned line between dark and light zones. Quiet — almost subliminal. A moulding line, not a stripe.</p>
+        </div>
+      </div>
+      <div class="motif motif-mezzanine">
+        <div class="demo"></div>
+        <div class="text">
+          <h3>Mezzanine panel band</h3>
+          <p class="small">A horizontal Mezzanine band hosting one paragraph + one image. Used once per page, max.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="components">
+  <div class="container">
+    <div class="eyebrow">06 · Components</div>
+    <h2 class="section-title">Buttons, hairlines, and the inset card.</h2>
+    <p class="lede">The production site has no rendered button shapes — only text-link nav. The redesign introduces a real primary, a ghost secondary, and a Linen-on-Portico inset for content cards.</p>
+
+    <div class="button-row">
+      <span class="btn primary">Develop with us <span class="arrow"></span></span>
+      <span class="btn">View portfolio <span class="arrow"></span></span>
+      <span class="btn ghost">Read the principals page <span class="arrow"></span></span>
+    </div>
+
+    <div class="row-2" style="margin-top:48px;">
+      <div style="background: var(--linen); color: var(--portico); padding: 32px; border: 1px solid var(--walnut);">
+        <div class="label" style="color: rgba(30,26,62,0.55);">Inset card · property leaf</div>
+        <h3 style="color: var(--portico); font-family: var(--serif-display); font-weight: 400; font-size: 28px; margin-top: 12px;">Westin Raleigh-Durham Airport</h3>
+        <p style="color: rgba(30,26,62,0.78); margin: 12px 0 0;">A 295-key full-service repositioning, brought from Sheraton to Westin standard in 2018. Operated by CMC since opening.</p>
+        <p class="label" style="color: rgba(30,26,62,0.55); margin-top: 24px;">Cary, NC · 2018 · Westin · Full-service</p>
+      </div>
+      <div style="border: 1px solid var(--walnut); padding: 32px;">
+        <div class="label">Editorial dark · default</div>
+        <h3 style="font-family: var(--serif-display); font-weight: 400; font-size: 28px; margin-top: 12px; color: var(--linen);">Repositioning is not a renovation.</h3>
+        <p style="color: var(--linen-soft); margin: 12px 0 0;">A repositioning earns a property a new flag, a new rate, and a new category. We have done it eleven times across the Carolinas — and we will name every one if you ask.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="photography">
+  <div class="container">
+    <div class="eyebrow">07 · Photography</div>
+    <h2 class="section-title">Buildings are the heroes. People are scale.</h2>
+
+    <div class="photo-rules" style="margin-top:32px;">
+      <div>
+        <div class="label" style="margin-bottom:12px;">Do</div>
+        <ul>
+          <li>Wide-angle exteriors at ground-to-roofline scale</li>
+          <li>Daylight only; cool blue skies preferred</li>
+          <li>Architectural rendering quality (clean facades)</li>
+          <li>Interiors of public spaces — lobby, lounge, dining</li>
+          <li>Vehicles and figures as scale references</li>
+          <li>Foreground sidewalk, street trees, porte-cochère</li>
+        </ul>
+      </div>
+      <div class="donts">
+        <div class="label" style="margin-bottom:12px;">Don't</div>
+        <ul>
+          <li>Tight close-ups of details or textures</li>
+          <li>People-first shots (smiling guests, hands)</li>
+          <li>Food / beverage close-ups</li>
+          <li>Drone-overhead shots</li>
+          <li>Black-and-white treatment</li>
+          <li>Stock business photography</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pillars">
+  <div class="container">
+    <div class="eyebrow">08 · Content pillars</div>
+    <h2 class="section-title">Four columns the site stands on.</h2>
+
+    <div class="pillar-grid" style="margin-top:32px;">
+      <div class="pillar">
+        <h3>About Us</h3>
+        <p class="small">Who CMC is — Raleigh-headquartered, principal-led, regionally focused. History, principals, philanthropy, and the rationale behind "striving for excellence."</p>
+      </div>
+      <div class="pillar">
+        <h3>What We Do</h3>
+        <p class="small">The operating disciplines — Management, Development, Construction. Each gets its own page describing model, scope, and representative work.</p>
+      </div>
+      <div class="pillar">
+        <h3>Portfolio</h3>
+        <p class="small">The owned, managed, and developed property roster. Each entry names property, brand affiliation, city, and category.</p>
+      </div>
+      <div class="pillar">
+        <h3>Careers</h3>
+        <p class="small">Hourly and salaried opportunities across managed properties, plus corporate roles at Cary HQ. Operational, not aspirational.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="personas">
+  <div class="container">
+    <div class="eyebrow">09 · Personas</div>
+    <h2 class="section-title">Three readers. None of them are guests.</h2>
+
+    <div class="persona-grid" style="margin-top:32px;">
+
+      <div class="persona">
+        <div class="label">Persona · 01</div>
+        <h3>The Hotel Owner</h3>
+        <p>Owns the real estate and the franchise license; evaluating a third-party management or repositioning relationship. Reads looking for evidence of operational discipline and financial transparency.</p>
+        <div class="values">
+          <span>Trust</span><span>Predictability</span><span>Clear reporting</span><span>Reputational protection</span>
+        </div>
+        <blockquote>Show me the numbers and the names — and tell me what you'll do when something goes wrong.</blockquote>
+        <div class="stats">
+          <div><div class="v">10–250</div><div class="d">key range CMC manages within</div></div>
+          <div><div class="v">Westin · Hilton · IHG</div><div class="d">flag families expected</div></div>
+        </div>
+      </div>
+
+      <div class="persona">
+        <div class="label">Persona · 02</div>
+        <h3>The Franchise Partner</h3>
+        <p>Brand-side franchise representative or development director, evaluating CMC as a multi-property operator within their flag.</p>
+        <div class="values">
+          <span>Standards adherence</span><span>Pipeline visibility</span><span>Local market knowledge</span>
+        </div>
+        <blockquote>I'm placing one of my flags in your hands — show me you've earned that before.</blockquote>
+        <div class="stats">
+          <div><div class="v">30+ years</div><div class="d">regional operating tenure expected</div></div>
+        </div>
+      </div>
+
+      <div class="persona">
+        <div class="label">Persona · 03</div>
+        <h3>The Capital Partner</h3>
+        <p>LP investor or lender evaluating a deal CMC sponsors. Reads principals first, then portfolio, then philanthropy. Wants to see the same names show up across development, management, and repositioning.</p>
+        <div class="values">
+          <span>Full-cycle competence</span><span>Skin-in-the-game</span><span>Civic standing</span>
+        </div>
+        <blockquote>Track record beats narrative. Show me deals you sponsored, owned, ran, and exited.</blockquote>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="logo">
+  <div class="container">
+    <div class="eyebrow">10 · Logo</div>
+    <h2 class="section-title">Wordmark, white-on-dark, low-resolution.</h2>
+
+    <div class="logo-plate">
+      <div class="mark-wrap"><img src="assets/logo.png" alt="CMC Hotels wordmark"></div>
+      <div>
+        <div class="label">Source · img-tag</div>
+        <p class="small" style="margin-top:8px;">Extracted from cmchotels.com — a 120×60 PNG cached by the yootheme WordPress theme. The redesign should re-issue the mark as SVG before any production use.</p>
+        <ul>
+          <li><b>Clear space</b> · cap-height of the wordmark on all sides.</li>
+          <li><b>Don't</b> · place on backgrounds lighter than mid-grey without a dark variant.</li>
+          <li><b>Don't</b> · stretch, skew, or recolor.</li>
+          <li><b>Don't</b> · lock to a property name or franchise mark without permission.</li>
+          <li><b>Missing</b> · dark wordmark, monochrome variant, stacked variant. Commission as part of the refresh.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="spacing">
+  <div class="container">
+    <div class="eyebrow">11 · Spacing &amp; shape</div>
+    <h2 class="section-title">A 2× scale. Sharp corners — for now.</h2>
+
+    <div class="spacing-grid" style="margin-top:32px;">
+      <div class="spacing"><div class="bar" style="width: 8px; height: 8px;"></div><div class="name">XS</div><div class="v">8px</div></div>
+      <div class="spacing"><div class="bar" style="width: 16px; height: 16px;"></div><div class="name">S</div><div class="v">16px</div></div>
+      <div class="spacing"><div class="bar" style="width: 32px; height: 32px;"></div><div class="name">M</div><div class="v">32px</div></div>
+      <div class="spacing"><div class="bar" style="width: 64px; height: 64px;"></div><div class="name">L</div><div class="v">64px</div></div>
+      <div class="spacing"><div class="bar" style="width: 96px; height: 96px;"></div><div class="name">XL</div><div class="v">96px</div></div>
+      <div class="spacing"><div class="bar" style="width: 120px; height: 120px;"></div><div class="name">XXL</div><div class="v">160px</div></div>
+    </div>
+
+    <p class="small" style="margin-top:32px;">Border-radius is currently 0px (sharp) across the production site. The refresh may introduce a softer signature radius — flagged as an evolution, not a faithful capture.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>CMC Hotels · Brand profile</div>
+    <div>Generated 2026-04-27 · stardust:brand</div>
+  </div>
+</footer>
+
+</body>
+</html>
